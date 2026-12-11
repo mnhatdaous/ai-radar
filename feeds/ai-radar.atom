@@ -2,10 +2,274 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>AI Radar</title>
   <id>urn:ai-radar:feed</id>
-  <updated>2026-12-10T14:35:41Z</updated>
+  <updated>2026-12-11T15:23:20Z</updated>
   <author>
     <name>ai-radar</name>
   </author>
+  <entry>
+    <title>DietrichGebert/ponytail</title>
+    <id>https://github.com/dietrichgebert/ponytail</id>
+    <link href="https://github.com/DietrichGebert/ponytail" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</summary>
+    <category term="repo" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>usemoss/moss</title>
+    <id>https://github.com/usemoss/moss</id>
+    <link href="https://github.com/usemoss/moss" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.</summary>
+    <category term="repo" />
+    <category term="infra" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>garrytan/gstack</title>
+    <id>https://github.com/garrytan/gstack</id>
+    <link href="https://github.com/garrytan/gstack" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.</summary>
+    <category term="repo" />
+    <category term="coding" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>KKKKhazix/khazix-skills</title>
+    <id>https://github.com/kkkkhazix/khazix-skills</id>
+    <link href="https://github.com/KKKKhazix/khazix-skills" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents</summary>
+    <category term="repo" />
+    <category term="coding" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>netease-youdao/LobsterAI</title>
+    <id>https://github.com/netease-youdao/lobsterai</id>
+    <link href="https://github.com/netease-youdao/LobsterAI" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser &amp; computer use, multi-agent, MCP, plugins &amp; scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram &amp; Discord.</summary>
+    <category term="repo" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>ComposioHQ/awesome-claude-skills</title>
+    <id>https://github.com/composiohq/awesome-claude-skills</id>
+    <link href="https://github.com/ComposioHQ/awesome-claude-skills" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows</summary>
+    <category term="repo" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>langchain-ai/langgraph</title>
+    <id>https://github.com/langchain-ai/langgraph</id>
+    <link href="https://github.com/langchain-ai/langgraph" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Build resilient agents.</summary>
+    <category term="repo" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>weave-os/router</title>
+    <id>https://github.com/weave-os/router</id>
+    <link href="https://github.com/weave-os/router" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.</summary>
+    <category term="repo" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>vllm-project/vllm-omni</title>
+    <id>https://github.com/vllm-project/vllm-omni</id>
+    <link href="https://github.com/vllm-project/vllm-omni" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">A framework for efficient model inference with omni-modality models</summary>
+    <category term="repo" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>MervinPraison/PraisonAI</title>
+    <id>https://github.com/mervinpraison/praisonai</id>
+    <link href="https://github.com/MervinPraison/PraisonAI" />
+    <updated>2026-12-11T15:23:20Z</updated>
+    <summary type="text">Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</summary>
+    <category term="repo" />
+    <category term="agents" />
+    <category term="open-source" />
+    <category term="policy" />
+  </entry>
+  <entry>
+    <title>Easing power grid congestion</title>
+    <id>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</id>
+    <link href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" />
+    <updated>2026-12-11T14:59:34Z</updated>
+    <summary type="text">CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.</summary>
+    <category term="blog" />
+  </entry>
+  <entry>
+    <title>Meta’s Muse Charm is a little too cute</title>
+    <id>https://theverge.com/tech/1053803/meta-muse-charm-ai-review</id>
+    <link href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review" />
+    <updated>2026-12-11T13:00:00Z</updated>
+    <summary type="text">The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]</summary>
+    <category term="news" />
+    <link rel="related" href="https://dev.to/soutalab/13-riepozitoriiev-github-dlia-opytnykh-polzovatieliei-meta-muse-provierieno-v-diekabrie-2026-ghoda-22i6" title="13 репозиториев GitHub для опытных пользователей Meta Muse (проверено в декабре 2026 года)" />
+  </entry>
+  <entry>
+    <title>OpenFace – a permanent archive for open-source AI models</title>
+    <id>https://openface.co/</id>
+    <link href="https://openface.co/" />
+    <updated>2026-12-11T08:57:01Z</updated>
+    <summary type="text">OpenFace – a permanent archive for open-source AI models</summary>
+    <category term="discussion" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>How to Make Real Pixel Art Games with AI</title>
+    <id>https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</id>
+    <link href="https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai" />
+    <updated>2026-12-11T06:19:26Z</updated>
+    <summary type="text">How to Make Real Pixel Art Games with AI</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Is your son an open source AI hacker?</title>
+    <id>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</id>
+    <link href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html" />
+    <updated>2026-12-11T05:00:21Z</updated>
+    <summary type="text">Is your son an open source AI hacker?</summary>
+    <category term="discussion" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>Inside Nvidia and Microsoft's fight against open-weight AI rules</title>
+    <id>https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888</id>
+    <link href="https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888" />
+    <updated>2026-12-11T03:02:37Z</updated>
+    <summary type="text">Inside Nvidia and Microsoft's fight against open-weight AI rules</summary>
+    <category term="discussion" />
+    <category term="infra" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
+    <id>https://x.com/franzbruckhoff/status/2130839147124519241</id>
+    <link href="https://twitter.com/franzbruckhoff/status/2130839147124519241" />
+    <updated>2026-12-11T02:39:54Z</updated>
+    <summary type="text">US govt and frontier AI labs plotting to kill off open-weight AI models?</summary>
+    <category term="discussion" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>Artex: AI autonomous penetration testing system</title>
+    <id>https://github.com/baarai/artex</id>
+    <link href="https://github.com/BaaRai/ARTEX" />
+    <updated>2026-12-11T00:31:36Z</updated>
+    <summary type="text">Artex: AI autonomous penetration testing system</summary>
+    <category term="discussion" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>GitLab pushes a prompt injection to every instance</title>
+    <id>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance</id>
+    <link href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" />
+    <updated>2026-12-10T20:13:06Z</updated>
+    <summary type="text">GitLab pushes a prompt injection to every instance</summary>
+    <category term="discussion" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Two House bills target open-weight AI with KYC checks and weight-release bans</title>
+    <id>https://x.com/superalesha/status/2130956967006908910</id>
+    <link href="https://twitter.com/superalesha/status/2130956967006908910" />
+    <updated>2026-12-10T18:59:11Z</updated>
+    <summary type="text">Two House bills target open-weight AI with KYC checks and weight-release bans</summary>
+    <category term="discussion" />
+    <category term="open-source" />
+    <category term="policy" />
+  </entry>
+  <entry>
+    <title>Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us</title>
+    <id>https://youtube.com/watch?v=claxN4oxDuY</id>
+    <link href="https://www.youtube.com/watch?v=claxN4oxDuY" />
+    <updated>2026-12-10T18:03:56Z</updated>
+    <summary type="text">Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’</title>
+    <id>https://theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic</id>
+    <link href="https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic" />
+    <updated>2026-12-10T17:32:13Z</updated>
+    <summary type="text">The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development Time magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial intelligence development. “For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an…</summary>
+    <category term="news" />
+    <category term="infra" />
+    <category term="multimodal" />
+    <link rel="related" href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants" title="Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act" />
+  </entry>
+  <entry>
+    <title>What 490k people told Anthropic they want from AI</title>
+    <id>https://institute.anthropic.com/your-thoughts-on-ai</id>
+    <link href="https://institute.anthropic.com/your-thoughts-on-ai/" />
+    <updated>2026-12-10T17:04:23Z</updated>
+    <summary type="text">What 490k people told Anthropic they want from AI</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
+    <id>https://news.ycombinator.com/item?id=50840628</id>
+    <link href="https://news.ycombinator.com/item?id=50840628" />
+    <updated>2026-12-10T16:47:56Z</updated>
+    <summary type="text">Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional…</summary>
+    <category term="discussion" />
+    <category term="evals" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>51bodila/all-uncensored-ai</title>
+    <id>https://github.com/51bodila/all-uncensored-ai</id>
+    <link href="https://github.com/51bodila/all-uncensored-ai" />
+    <updated>2026-12-10T16:25:28Z</updated>
+    <summary type="text">Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</summary>
+    <category term="repo" />
+    <category term="llm" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>Does YC still accept non-AI startups since most of the hype is all about AI?</title>
+    <id>https://news.ycombinator.com/item?id=50840177</id>
+    <link href="https://news.ycombinator.com/item?id=50840177" />
+    <updated>2026-12-10T16:14:23Z</updated>
+    <summary type="text">I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.</summary>
+    <category term="discussion" />
+    <category term="business" />
+  </entry>
+  <entry>
+    <title>Investing in San Francisco</title>
+    <id>https://openai.com/index/investing-in-san-francisco-housing</id>
+    <link href="https://openai.com/index/investing-in-san-francisco-housing" />
+    <updated>2026-12-10T15:00:00Z</updated>
+    <summary type="text">OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</summary>
+    <category term="blog" />
+    <link rel="related" href="https://elevenlabs.io/blog/san-francisco-giants" title="How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups" />
+  </entry>
+  <entry>
+    <title>Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement</title>
+    <id>https://whyileftgoogle.ai/</id>
+    <link href="https://whyileftgoogle.ai/" />
+    <updated>2026-12-10T14:57:43Z</updated>
+    <summary type="text">Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement</summary>
+    <category term="discussion" />
+  </entry>
   <entry>
     <title>pingdotgg/t3code</title>
     <id>https://github.com/pingdotgg/t3code</id>
@@ -28,6 +292,14 @@
     <category term="rag-search" />
   </entry>
   <entry>
+    <title>MiniMax-AI/minimax-code</title>
+    <id>https://github.com/minimax-ai/minimax-code</id>
+    <link href="https://github.com/MiniMax-AI/minimax-code" />
+    <updated>2026-12-10T14:35:41Z</updated>
+    <summary type="text">MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</summary>
+    <category term="repo" />
+  </entry>
+  <entry>
     <title>nightly-labs/openbot</title>
     <id>https://github.com/nightly-labs/openbot</id>
     <link href="https://github.com/nightly-labs/openbot" />
@@ -39,81 +311,13 @@
     <category term="coding" />
   </entry>
   <entry>
-    <title>apify/apify-mcp-server</title>
-    <id>https://github.com/apify/apify-mcp-server</id>
-    <link href="https://github.com/apify/apify-mcp-server" />
+    <title>forcedotcom/sf-skills</title>
+    <id>https://github.com/forcedotcom/sf-skills</id>
+    <link href="https://github.com/forcedotcom/sf-skills" />
     <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.</summary>
+    <summary type="text">Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</summary>
     <category term="repo" />
     <category term="agents" />
-  </entry>
-  <entry>
-    <title>MiniMax-AI/minimax-code</title>
-    <id>https://github.com/minimax-ai/minimax-code</id>
-    <link href="https://github.com/MiniMax-AI/minimax-code" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</summary>
-    <category term="repo" />
-  </entry>
-  <entry>
-    <title>anthropics/claude-code</title>
-    <id>https://github.com/anthropics/claude-code</id>
-    <link href="https://github.com/anthropics/claude-code" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</summary>
-    <category term="repo" />
-    <category term="coding" />
-    <category term="agents" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>google/artemis</title>
-    <id>https://github.com/google/artemis</id>
-    <link href="https://github.com/google/artemis" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.</summary>
-    <category term="repo" />
-    <category term="coding" />
-    <category term="evals" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>majidmanzarpour/threejs-game-skills</title>
-    <id>https://github.com/majidmanzarpour/threejs-game-skills</id>
-    <link href="https://github.com/majidmanzarpour/threejs-game-skills" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.</summary>
-    <category term="repo" />
-    <category term="agents" />
-    <category term="multimodal" />
-  </entry>
-  <entry>
-    <title>langchain-ai/deepagents</title>
-    <id>https://github.com/langchain-ai/deepagents</id>
-    <link href="https://github.com/langchain-ai/deepagents" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">The batteries-included agent harness.</summary>
-    <category term="repo" />
-    <category term="agents" />
-  </entry>
-  <entry>
-    <title>Ar9av/obsidian-wiki</title>
-    <id>https://github.com/ar9av/obsidian-wiki</id>
-    <link href="https://github.com/Ar9av/obsidian-wiki" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents</summary>
-    <category term="repo" />
-    <category term="agents" />
-  </entry>
-  <entry>
-    <title>Bennettxai/FounderOS</title>
-    <id>https://github.com/bennettxai/founderos</id>
-    <link href="https://github.com/Bennettxai/FounderOS" />
-    <updated>2026-12-10T14:35:41Z</updated>
-    <summary type="text">An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.</summary>
-    <category term="repo" />
-    <category term="agents" />
-    <category term="open-source" />
   </entry>
   <entry>
     <title>Honoring human rights defenders</title>
@@ -122,53 +326,27 @@
     <updated>2026-12-10T14:00:00Z</updated>
     <summary type="text">On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</summary>
     <category term="blog" />
-    <link rel="related" href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" title="OpenAI slapped with a human rights complaint over its climate pollution" />
-    <link rel="related" href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/" title="New Human Rights Complaint Targets OpenAI’s Emissions" />
+    <link rel="related" href="https://spectrum.ieee.org/human-vs-machine-rights" title="Humans Have Rights. Machines Do Not" />
   </entry>
   <entry>
-    <title>Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</title>
-    <id>https://latent.space/p/decision-models-security</id>
-    <link href="https://latent.space/p/decision-models-security/" />
-    <updated>2026-12-10T14:00:00Z</updated>
-    <summary type="text">We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.</summary>
-    <category term="blog" />
+    <title>DeepSeek weighs $250B IPO, filing by February</title>
+    <id>https://reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10</id>
+    <link href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/" />
+    <updated>2026-12-10T11:40:19Z</updated>
+    <summary type="text">DeepSeek weighs $250B IPO, filing by February</summary>
+    <category term="discussion" />
+    <category term="business" />
     <category term="llm" />
   </entry>
   <entry>
-    <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
-    <id>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</id>
-    <link href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" />
-    <updated>2026-12-10T13:59:25Z</updated>
-    <summary type="text">AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.</summary>
+    <title>Reconstructing molecular structures with AI</title>
+    <id>https://openai.com/index/reconstructing-molecular-structures-with-ai</id>
+    <link href="https://openai.com/index/reconstructing-molecular-structures-with-ai" />
+    <updated>2026-12-10T08:00:00Z</updated>
+    <summary type="text">OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</summary>
     <category term="blog" />
-    <category term="science-health" />
-  </entry>
-  <entry>
-    <title>"Today is my last day at Anthropic"</title>
-    <id>https://x.com/RyanRodemoyer2/status/2130823612852523146</id>
-    <link href="https://twitter.com/RyanRodemoyer2/status/2130823612852523146" />
-    <updated>2026-12-10T13:32:14Z</updated>
-    <summary type="text">"Today is my last day at Anthropic"</summary>
-    <category term="discussion" />
-  </entry>
-  <entry>
-    <title>Ask HN: Where Is the AI Productivity?</title>
-    <id>https://news.ycombinator.com/item?id=50835699</id>
-    <link href="https://news.ycombinator.com/item?id=50835699" />
-    <updated>2026-12-10T09:25:20Z</updated>
-    <summary type="text">The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?</summary>
-    <category term="discussion" />
     <category term="llm" />
-  </entry>
-  <entry>
-    <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-    <id>https://huggingface.co/blog/qvac/transcribepsy2</id>
-    <link href="https://huggingface.co/blog/qvac/transcribepsy2" />
-    <updated>2026-12-10T09:18:08Z</updated>
-    <summary type="text">QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</summary>
-    <category term="blog" />
-    <category term="infra" />
-    <category term="multimodal" />
+    <link rel="related" href="https://www.unite.ai/iceberg-2-0-improves-molecular-structure-ranking-from-mass-spectra/" title="ICEBERG 2.0 Improves Molecular Structure Ranking From Mass Spectra" />
   </entry>
   <entry>
     <title>A bill to provide for federal oversight of frontier AI [pdf]</title>
@@ -177,6 +355,137 @@
     <updated>2026-12-10T04:24:35Z</updated>
     <summary type="text">A bill to provide for federal oversight of frontier AI [pdf]</summary>
     <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+    <id>https://anthropic.com/news/risk-report-updates</id>
+    <link href="https://www.anthropic.com/news/risk-report-updates" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.</summary>
+    <category term="blog" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Coding2Anything</title>
+    <id>https://arxiv.org/abs/2612.11844</id>
+    <link href="https://arxiv.org/abs/2612.11844" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm…</summary>
+    <category term="paper" />
+    <category term="coding" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>CausalViT: A Native Causal Vision Encoder at Million-Token Scale</title>
+    <id>https://arxiv.org/abs/2612.11463</id>
+    <link href="https://arxiv.org/abs/2612.11463" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?</title>
+    <id>https://arxiv.org/abs/2612.13820</id>
+    <link href="https://arxiv.org/abs/2612.13820" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">A benchmark of 31 vision-language models on facial and physiological cues shows that physiological state estimation fails while a modified 2B VLM with skin-color averaging and frame comparison improves heart rate, respiration, and exercise recognition.</summary>
+    <category term="paper" />
+    <category term="evals" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>OpticsLab: Can LLM Agents Run Laboratory Experiments?</title>
+    <id>https://arxiv.org/abs/2612.13082</id>
+    <link href="https://arxiv.org/abs/2612.13082" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups.</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="agents" />
+    <category term="evals" />
+  </entry>
+  <entry>
+    <title>Multi-LoRA Training: Synchronization Is All Devices Don't Need</title>
+    <id>https://arxiv.org/abs/2612.15016</id>
+    <link href="https://arxiv.org/abs/2612.15016" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and…</summary>
+    <category term="paper" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications</title>
+    <id>https://arxiv.org/abs/2612.13254</id>
+    <link href="https://arxiv.org/abs/2612.13254" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the…</summary>
+    <category term="paper" />
+    <category term="coding" />
+    <category term="agents" />
+    <category term="evals" />
+  </entry>
+  <entry>
+    <title>SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale</title>
+    <id>https://arxiv.org/abs/2612.14240</id>
+    <link href="https://arxiv.org/abs/2612.14240" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">SAMTok-v2 enhances multimodal large language models with a flexible-prompt object tokenizer, dense grounded annotations, and multi-teacher distillation to jointly improve region understanding and mask generation across segmentation, captioning, and VQA tasks.</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>ClickWise: From Target Presence to Actionability in GUI Grounding</title>
+    <id>https://arxiv.org/abs/2612.11116</id>
+    <link href="https://arxiv.org/abs/2612.11116" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">ClickWise evaluates GUI grounding by actionability, revealing that models often fail to refuse clicks on visible but blocked or disabled targets, while a training-free Ground-then-Judge approach improves click and refusal decisions.</summary>
+    <category term="paper" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents</title>
+    <id>https://arxiv.org/abs/2612.00978</id>
+    <link href="https://arxiv.org/abs/2612.00978" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">Kairos 3.2 is a steerability-focused world-action foundation model pretrained on 200K hours of egocentric data, using hierarchical instructions, latent action representations, and a nested mixture-of-transformers architecture to improve cross-embodiment physical task performance and agentic control.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Exploring Visual Representations for World-Action Models</title>
+    <id>https://arxiv.org/abs/2612.12528</id>
+    <link href="https://arxiv.org/abs/2612.12528" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">A controlled study of visual representation spaces for world-action models finds that representation latents aligned to a second space via Feature Forcing provide the best state and yield state-of-the-art robot policy results.</summary>
+    <category term="paper" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Bind-and-Reconstruct Post-Training for VLA In-Context Learning</title>
+    <id>https://arxiv.org/abs/2612.14355</id>
+    <link href="https://arxiv.org/abs/2612.14355" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">BRIDGE is a post-training method that improves in-context learning in vision-language-action policies by binding action tokens to observation and instruction tokens and reconstructing demonstration actions, enabling better adaptation to new tasks.</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents</title>
+    <id>https://arxiv.org/abs/2612.01540</id>
+    <link href="https://arxiv.org/abs/2612.01540" />
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary type="text">A benchmark of 81 biomedical software tasks across 33 repositories and eight languages evaluates reasoning models on repository-level changes, finding that many failures involve scientific errors that still pass local tests.</summary>
+    <category term="paper" />
+    <category term="coding" />
+    <category term="evals" />
+    <category term="agents" />
+    <category term="llm" />
   </entry>
   <entry>
     <title>Try your Google AI Ultra plan in eligible coding agents</title>
@@ -190,13 +499,14 @@
     <category term="llm" />
   </entry>
   <entry>
-    <title>ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting</title>
-    <id>https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l</id>
-    <link href="https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l" />
-    <updated>2026-12-09T20:56:23Z</updated>
-    <summary type="text">ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting</summary>
-    <category term="discussion" />
-    <category term="llm" />
+    <title>warpdotdev/open-factory-spec</title>
+    <id>https://github.com/warpdotdev/open-factory-spec</id>
+    <link href="https://github.com/warpdotdev/open-factory-spec" />
+    <updated>2026-12-09T22:12:08Z</updated>
+    <summary type="text">Open Factory Spec is an open, declarative specification for building software factories.</summary>
+    <category term="repo" />
+    <category term="agents" />
+    <category term="coding" />
   </entry>
   <entry>
     <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
@@ -209,27 +519,36 @@
     <link rel="related" href="https://claude.com/resources/articles/explore-artifacts" title="Anthropic announces Explore, a Claude artifacts app store" />
   </entry>
   <entry>
-    <title>The transition to post-quantum cryptography is urgent but confusing</title>
-    <id>https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing</id>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing" />
-    <updated>2026-12-09T17:34:17Z</updated>
-    <summary type="text">The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to "immediately accelerate the transition to post-quantum cryptography" and the world's tech giants sounding the alarm about secretive AI findings that underscore "weaknesses in some […]</summary>
-    <category term="news" />
-    <category term="policy" />
-    <link rel="related" href="https://huggingface.co/blog/ssh-post-quantum" title="Post-quantum SSH on the Hub" />
-    <link rel="related" href="https://openai.com/index/joint-statement-post-quantum-cryptography" title="Joint statement on transition to post-quantum cryptography" />
-    <link rel="related" href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" title="Joint statement on transition to post-quantum cryptography" />
-    <link rel="related" href="https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html" title="Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams" />
-    <link rel="related" href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" title="[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now" />
-    <link rel="related" href="https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/" title="Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography" />
+    <title>CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction</title>
+    <id>https://arxiv.org/abs/2612.15486</id>
+    <link href="https://arxiv.org/abs/2612.15486" />
+    <updated>2026-12-09T18:58:32Z</updated>
+    <summary type="text">Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight…</summary>
+    <category term="paper" />
+    <category term="research" />
   </entry>
   <entry>
-    <title>AI's water use is colossal – scientists are now revealing just how big</title>
-    <id>https://nature.com/articles/d41586-026-04017-8</id>
-    <link href="https://www.nature.com/articles/d41586-026-04017-8" />
-    <updated>2026-12-09T16:43:20Z</updated>
-    <summary type="text">AI's water use is colossal – scientists are now revealing just how big</summary>
-    <category term="discussion" />
+    <title>DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
+    <id>https://arxiv.org/abs/2612.15485</id>
+    <link href="https://arxiv.org/abs/2612.15485" />
+    <updated>2026-12-09T18:58:13Z</updated>
+    <summary type="text">DiFF3R recovers static content occluded by distractors by completing features in a 3D foundation model’s representation space using flow matching and cross-view cues, without requiring masks at inference.</summary>
+    <category term="paper" />
+    <category term="infra" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work</title>
+    <id>https://arxiv.org/abs/2612.15352</id>
+    <link href="https://arxiv.org/abs/2612.15352" />
+    <updated>2026-12-09T17:36:59Z</updated>
+    <summary type="text">A new benchmark evaluates multimodal large language model agents over ten consecutive workdays in six realistic workplaces, testing continual interaction, cross-day memory, and self-improvement through reusable workspace notes and control code.</summary>
+    <category term="paper" />
+    <category term="robotics" />
+    <category term="agents" />
+    <category term="coding" />
+    <category term="evals" />
+    <category term="llm" />
   </entry>
   <entry>
     <title>Theta – A foundation model trained on neural network weights directly</title>
@@ -240,13 +559,14 @@
     <category term="discussion" />
   </entry>
   <entry>
-    <title>Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds</title>
-    <id>https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09</id>
-    <link href="https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/" />
-    <updated>2026-12-09T14:33:33Z</updated>
-    <summary type="text">Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds</summary>
-    <category term="discussion" />
-    <category term="infra" />
+    <title>WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales</title>
+    <id>https://arxiv.org/abs/2612.15097</id>
+    <link href="https://arxiv.org/abs/2612.15097" />
+    <updated>2026-12-09T14:53:42Z</updated>
+    <summary type="text">In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+    <category term="rag-search" />
   </entry>
   <entry>
     <title>Google is rolling out its Gemini AI agent for work</title>
@@ -259,8 +579,8 @@
     <category term="llm" />
     <link rel="related" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" title="Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work" />
     <link rel="related" href="https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/" title="Google brings rival AI models into its Gemini business agent while launching &quot;Minis&quot; as AI teammates" />
-    <link rel="related" href="https://www.unite.ai/scale-ai-to-build-and-evaluate-gemini-agents-on-google-cloud/" title="Scale AI to Build and Evaluate Gemini Agents on Google Cloud" />
     <link rel="related" href="https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html" title="Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers" />
+    <link rel="related" href="https://www.unite.ai/scale-ai-to-build-and-evaluate-gemini-agents-on-google-cloud/" title="Scale AI to Build and Evaluate Gemini Agents on Google Cloud" />
   </entry>
   <entry>
     <title>Why are we taking AI executives seriously?</title>
@@ -270,29 +590,6 @@
     <summary type="text">Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has…</summary>
     <category term="discussion" />
     <category term="llm" />
-  </entry>
-  <entry>
-    <title>mksglu/context-mode</title>
-    <id>https://github.com/mksglu/context-mode</id>
-    <link href="https://github.com/mksglu/context-mode" />
-    <updated>2026-12-09T11:41:10Z</updated>
-    <summary type="text">Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</summary>
-    <category term="repo" />
-    <category term="coding" />
-    <category term="llm" />
-    <category term="agents" />
-  </entry>
-  <entry>
-    <title>genspark-ai/genoffice</title>
-    <id>https://github.com/genspark-ai/genoffice</id>
-    <link href="https://github.com/genspark-ai/genoffice" />
-    <updated>2026-12-09T11:41:10Z</updated>
-    <summary type="text">Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows &amp; Linux.</summary>
-    <category term="repo" />
-    <category term="coding" />
-    <category term="agents" />
-    <category term="llm" />
-    <category term="open-source" />
   </entry>
   <entry>
     <title>How much water and electricity does AI use?</title>
@@ -313,17 +610,6 @@
     <category term="paper" />
   </entry>
   <entry>
-    <title>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</title>
-    <id>https://arxiv.org/abs/2612.09708</id>
-    <link href="https://arxiv.org/abs/2612.09708" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary type="text">A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="evals" />
-    <category term="infra" />
-  </entry>
-  <entry>
     <title>RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research</title>
     <id>https://arxiv.org/abs/2612.12838</id>
     <link href="https://arxiv.org/abs/2612.12838" />
@@ -335,12 +621,15 @@
     <category term="evals" />
   </entry>
   <entry>
-    <title>MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
-    <id>https://arxiv.org/abs/2612.13005</id>
-    <link href="https://arxiv.org/abs/2612.13005" />
+    <title>ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training</title>
+    <id>https://arxiv.org/abs/2612.09708</id>
+    <link href="https://arxiv.org/abs/2612.09708" />
     <updated>2026-12-09T00:00:00Z</updated>
-    <summary type="text">Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from…</summary>
+    <summary type="text">A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.</summary>
     <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="infra" />
   </entry>
   <entry>
     <title>Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model</title>
@@ -352,6 +641,14 @@
     <category term="multimodal" />
     <category term="infra" />
     <category term="llm" />
+  </entry>
+  <entry>
+    <title>MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion</title>
+    <id>https://arxiv.org/abs/2612.13005</id>
+    <link href="https://arxiv.org/abs/2612.13005" />
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary type="text">Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from…</summary>
+    <category term="paper" />
   </entry>
   <entry>
     <title>Quantization Everywhere with Rotated Fourier Surrogate</title>
@@ -401,34 +698,6 @@
     <category term="llm" />
   </entry>
   <entry>
-    <title>Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation</title>
-    <id>https://arxiv.org/abs/2612.11322</id>
-    <link href="https://arxiv.org/abs/2612.11322" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary type="text">On-policy distillation can transfer from reinforcement learning teachers only when their output distributions lie on the student’s representable manifold, with same-architecture teachers reachable and geometric mixtures or domain routing improving fit.</summary>
-    <category term="paper" />
-  </entry>
-  <entry>
-    <title>RiboLoop: A parameter-efficient and interpretable RNA foundation Model</title>
-    <id>https://arxiv.org/abs/2612.12434</id>
-    <link href="https://arxiv.org/abs/2612.12434" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary type="text">RiboLoop, a parameter-efficient RNA foundation model with shared Transformer layers, achieves top zero-shot RNA property prediction and reveals how functional and structural information emerges across iterative computation.</summary>
-    <category term="paper" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents</title>
-    <id>https://arxiv.org/abs/2612.10395</id>
-    <link href="https://arxiv.org/abs/2612.10395" />
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary type="text">AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories…</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="business" />
-    <category term="evals" />
-  </entry>
-  <entry>
     <title>Anthropic blocks Claude from cybersecurity research that could crack encryption</title>
     <id>https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research</id>
     <link href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" />
@@ -451,16 +720,6 @@
     <category term="llm" />
   </entry>
   <entry>
-    <title>Anthropic restricts Claude AI models from being used to break cryptography</title>
-    <id>https://cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html</id>
-    <link href="https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" />
-    <updated>2026-12-08T19:08:47Z</updated>
-    <summary type="text">The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.</summary>
-    <category term="news" />
-    <category term="llm" />
-    <link rel="related" href="https://twitter.com/AndrewCurran_/status/2130349842480402538" title="Anthropic bans cryptography research using Claude" />
-  </entry>
-  <entry>
     <title>WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</title>
     <id>https://arxiv.org/abs/2612.13700</id>
     <link href="https://arxiv.org/abs/2612.13700" />
@@ -469,6 +728,19 @@
     <category term="paper" />
     <category term="evals" />
     <category term="infra" />
+  </entry>
+  <entry>
+    <title>TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</title>
+    <id>https://arxiv.org/abs/2612.13699</id>
+    <link href="https://arxiv.org/abs/2612.13699" />
+    <updated>2026-12-08T18:59:53Z</updated>
+    <summary type="text">A benchmark for Think-with-Multiple-Images assesses multimodal large language models on coordinating visual operations across images, revealing large gaps in accuracy and tool-use efficiency.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="llm" />
+    <category term="multimodal" />
+    <category term="business" />
   </entry>
   <entry>
     <title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
@@ -483,6 +755,15 @@
     <category term="open-source" />
   </entry>
   <entry>
+    <title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
+    <id>https://arxiv.org/abs/2612.13678</id>
+    <link href="https://arxiv.org/abs/2612.13678" />
+    <updated>2026-12-08T18:55:21Z</updated>
+    <summary type="text">Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
     <title>OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
     <id>https://arxiv.org/abs/2612.13675</id>
     <link href="https://arxiv.org/abs/2612.13675" />
@@ -490,43 +771,6 @@
     <summary type="text">As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition…</summary>
     <category term="paper" />
     <category term="agents" />
-  </entry>
-  <entry>
-    <title>I am curious about the anti-AI motivations</title>
-    <id>https://x.com/ID_AA_Carmack/status/2130364067005251907</id>
-    <link href="https://twitter.com/ID_AA_Carmack/status/2130364067005251907" />
-    <updated>2026-12-08T18:25:27Z</updated>
-    <summary type="text">I am curious about the anti-AI motivations</summary>
-    <category term="discussion" />
-  </entry>
-  <entry>
-    <title>Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations</title>
-    <id>https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380</id>
-    <link href="https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380" />
-    <updated>2026-12-08T18:09:27Z</updated>
-    <summary type="text">Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations</summary>
-    <category term="discussion" />
-  </entry>
-  <entry>
-    <title>Google unveils Nano Banana 3 image model supporting transparency and layers</title>
-    <id>https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers</id>
-    <link href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/" />
-    <updated>2026-12-08T17:14:00Z</updated>
-    <summary type="text">The new model rolls out across Google's Gemini ecosystem today.</summary>
-    <category term="news" />
-    <category term="llm" />
-    <category term="multimodal" />
-    <link rel="related" href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" title="Google’s Nano Banana 3 adds layers to take on pro image editing" />
-    <link rel="related" href="https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator" title="Google’s Nano Banana 3 AI image generator can match your custom style" />
-    <link rel="related" href="https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/" title="Google takes aim at Photoshop with its new Nano Banana 3 image model" />
-  </entry>
-  <entry>
-    <title>State of AI, 2026</title>
-    <id>https://openrouter.ai/state-of-ai/2026</id>
-    <link href="https://openrouter.ai/state-of-ai/2026" />
-    <updated>2026-12-08T17:00:16Z</updated>
-    <summary type="text">State of AI, 2026</summary>
-    <category term="discussion" />
   </entry>
   <entry>
     <title>Sample&amp;Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions</title>
@@ -546,55 +790,6 @@
     <category term="blog" />
     <link rel="related" href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" title="[AINews] Nano Banana 3: Editability is All You Need" />
     <link rel="related" href="https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway" title="Gemini Nano Banana 3 now available on AI Gateway" />
-  </entry>
-  <entry>
-    <title>Local LLM development is here?</title>
-    <id>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</id>
-    <link href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/" />
-    <updated>2026-12-08T11:43:29Z</updated>
-    <summary type="text">Local LLM development is here?</summary>
-    <category term="discussion" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>erkamyaman/sleepytoken</title>
-    <id>https://github.com/erkamyaman/sleepytoken</id>
-    <link href="https://github.com/erkamyaman/sleepytoken" />
-    <updated>2026-12-08T11:07:44Z</updated>
-    <summary type="text">Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</summary>
-    <category term="repo" />
-    <category term="agents" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>magnitudedev/magnitude</title>
-    <id>https://github.com/magnitudedev/magnitude</id>
-    <link href="https://github.com/magnitudedev/magnitude" />
-    <updated>2026-12-08T11:00:25Z</updated>
-    <summary type="text">Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</summary>
-    <category term="repo" />
-    <category term="infra" />
-    <category term="open-source" />
-  </entry>
-  <entry>
-    <title>langbot-app/LangBot</title>
-    <id>https://github.com/langbot-app/langbot</id>
-    <link href="https://github.com/langbot-app/LangBot" />
-    <updated>2026-12-08T11:00:25Z</updated>
-    <summary type="text">Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow</summary>
-    <category term="repo" />
-    <category term="llm" />
-    <category term="agents" />
-    <category term="open-source" />
-  </entry>
-  <entry>
-    <title>Panniantong/Agent-Reach</title>
-    <id>https://github.com/panniantong/agent-reach</id>
-    <link href="https://github.com/Panniantong/Agent-Reach" />
-    <updated>2026-12-08T11:00:25Z</updated>
-    <summary type="text">Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</summary>
-    <category term="repo" />
-    <category term="agents" />
   </entry>
   <entry>
     <title>Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming</title>
@@ -634,77 +829,6 @@
     <category term="research" />
   </entry>
   <entry>
-    <title>VerticalExploit: Will Agents Exploit to Finish the Job?</title>
-    <id>https://arxiv.org/abs/2612.08340</id>
-    <link href="https://arxiv.org/abs/2612.08340" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we…</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="safety" />
-  </entry>
-  <entry>
-    <title>Unified Continuous Diffusion for Multimodal Modeling</title>
-    <id>https://arxiv.org/abs/2612.06732</id>
-    <link href="https://arxiv.org/abs/2612.06732" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR.</summary>
-    <category term="paper" />
-    <category term="multimodal" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</title>
-    <id>https://arxiv.org/abs/2612.11007</id>
-    <link href="https://arxiv.org/abs/2612.11007" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment…</summary>
-    <category term="paper" />
-    <category term="robotics" />
-  </entry>
-  <entry>
-    <title>UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes</title>
-    <id>https://arxiv.org/abs/2612.07585</id>
-    <link href="https://arxiv.org/abs/2612.07585" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified…</summary>
-    <category term="paper" />
-    <category term="multimodal" />
-    <category term="research" />
-  </entry>
-  <entry>
-    <title>DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</title>
-    <id>https://arxiv.org/abs/2612.10884</id>
-    <link href="https://arxiv.org/abs/2612.10884" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="evals" />
-  </entry>
-  <entry>
-    <title>Nanolize Code with Agents</title>
-    <id>https://arxiv.org/abs/2612.10354</id>
-    <link href="https://arxiv.org/abs/2612.10354" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites…</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="business" />
-    <category term="coding" />
-    <category term="open-source" />
-  </entry>
-  <entry>
-    <title>Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation</title>
-    <id>https://arxiv.org/abs/2612.10531</id>
-    <link href="https://arxiv.org/abs/2612.10531" />
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary type="text">Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the real videos. Five open-source models show three further failures: Inertia, ignoring opposite…</summary>
-    <category term="paper" />
-    <category term="multimodal" />
-    <category term="open-source" />
-  </entry>
-  <entry>
     <title>Code Any Shape: Feedforward 3D Program Generation from a Single Image</title>
     <id>https://arxiv.org/abs/2612.11712</id>
     <link href="https://arxiv.org/abs/2612.11712" />
@@ -712,26 +836,6 @@
     <summary type="text">Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to…</summary>
     <category term="paper" />
     <category term="llm" />
-  </entry>
-  <entry>
-    <title>WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild</title>
-    <id>https://arxiv.org/abs/2612.11709</id>
-    <link href="https://arxiv.org/abs/2612.11709" />
-    <updated>2026-12-07T18:59:18Z</updated>
-    <summary type="text">Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or…</summary>
-    <category term="paper" />
-    <category term="research" />
-  </entry>
-  <entry>
-    <title>WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling</title>
-    <id>https://arxiv.org/abs/2612.11702</id>
-    <link href="https://arxiv.org/abs/2612.11702" />
-    <updated>2026-12-07T18:57:21Z</updated>
-    <summary type="text">Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However…</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="llm" />
-    <category term="multimodal" />
   </entry>
   <entry>
     <title>Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps</title>
@@ -754,24 +858,6 @@
     <category term="research" />
   </entry>
   <entry>
-    <title>LoopMax: Aggressive Speculative Decoding for Looped Transformers</title>
-    <id>https://arxiv.org/abs/2612.11533</id>
-    <link href="https://arxiv.org/abs/2612.11533" />
-    <updated>2026-12-07T17:23:36Z</updated>
-    <summary type="text">LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.</summary>
-    <category term="paper" />
-    <category term="infra" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
-    <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
-    <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html" />
-    <updated>2026-12-07T07:08:03Z</updated>
-    <summary type="text">Comments</summary>
-    <category term="discussion" />
-  </entry>
-  <entry>
     <title>LLM UI Smells &amp; How to Avoid Them</title>
     <id>https://simonwillison.net/2026/Dec/7/llm-ui-smells</id>
     <link href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" />
@@ -792,16 +878,6 @@
     <category term="evals" />
   </entry>
   <entry>
-    <title>NSA Considers Security Clearances for Sensitive AI Cryptography Work</title>
-    <id>https://unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work</id>
-    <link href="https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/" />
-    <updated>2026-12-06T20:57:06Z</updated>
-    <summary type="text">Reuters reported on December 6, 2026 that the US National Security Agency is considering security clearances for people in the AI industry conducting sensitive cryptography research. The proposals also include giving the NSA first access to significant AI-assisted code-breaking findings and limiting commercial AI users’ ability to discover weaknesses in cryptographic algorithms. Two people…</summary>
-    <category term="news" />
-    <category term="policy" />
-    <link rel="related" href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" title="NSA weighing restrictions on AI-powered cryptography work" />
-  </entry>
-  <entry>
     <title>HKUDS/Game-Anything</title>
     <id>https://github.com/hkuds/game-anything</id>
     <link href="https://github.com/HKUDS/Game-Anything" />
@@ -820,16 +896,6 @@
     <category term="safety" />
     <link rel="related" href="https://openai.com/index/joint-statement-recent-advances-cryptography" title="Joint statement from OpenAI and Anthropic on recent advances in cryptography" />
     <link rel="related" href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/" title="Quoting Joint statement from OpenAI and Anthropic" />
-  </entry>
-  <entry>
-    <title>ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction</title>
-    <id>https://arxiv.org/abs/2612.07983</id>
-    <link href="https://arxiv.org/abs/2612.07983" />
-    <updated>2026-12-04T18:59:52Z</updated>
-    <summary type="text">Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a…</summary>
-    <category term="paper" />
-    <category term="research" />
-    <category term="safety" />
   </entry>
   <entry>
     <title>Fears over OpenAI missing revenue targets prompt tech sell-off</title>
@@ -855,15 +921,6 @@
     <category term="multimodal" />
   </entry>
   <entry>
-    <title>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</title>
-    <id>https://arxiv.org/abs/2612.05086</id>
-    <link href="https://arxiv.org/abs/2612.05086" />
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary type="text">Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul…</summary>
-    <category term="paper" />
-    <category term="agents" />
-  </entry>
-  <entry>
     <title>Agentic Geometric Perception</title>
     <id>https://arxiv.org/abs/2612.06322</id>
     <link href="https://arxiv.org/abs/2612.06322" />
@@ -884,18 +941,6 @@
     <category term="multimodal" />
   </entry>
   <entry>
-    <title>FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control</title>
-    <id>https://arxiv.org/abs/2612.06285</id>
-    <link href="https://arxiv.org/abs/2612.06285" />
-    <updated>2026-12-03T18:54:57Z</updated>
-    <summary type="text">Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer…</summary>
-    <category term="paper" />
-    <category term="agents" />
-    <category term="evals" />
-    <category term="infra" />
-    <category term="multimodal" />
-  </entry>
-  <entry>
     <title>Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents</title>
     <id>https://arxiv.org/abs/2612.06137</id>
     <link href="https://arxiv.org/abs/2612.06137" />
@@ -904,6 +949,15 @@
     <category term="paper" />
     <category term="agents" />
     <category term="business" />
+  </entry>
+  <entry>
+    <title>The Erasure Index: Your Model Still Remembers What It Unlearned</title>
+    <id>https://arxiv.org/abs/2612.05870</id>
+    <link href="https://arxiv.org/abs/2612.05870" />
+    <updated>2026-12-03T15:07:10Z</updated>
+    <summary type="text">The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.</summary>
+    <category term="paper" />
+    <category term="evals" />
   </entry>
   <entry>
     <title>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</title>
@@ -928,46 +982,6 @@
     <category term="open-source" />
   </entry>
   <entry>
-    <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
-    <id>https://arxiv.org/abs/2612.04362</id>
-    <link href="https://arxiv.org/abs/2612.04362" />
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary type="text">Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and…</summary>
-    <category term="paper" />
-    <category term="evals" />
-    <category term="research" />
-    <category term="robotics" />
-  </entry>
-  <entry>
-    <title>Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model</title>
-    <id>https://arxiv.org/abs/2612.03216</id>
-    <link href="https://arxiv.org/abs/2612.03216" />
-    <updated>2026-12-03T00:00:00Z</updated>
-    <summary type="text">Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong generation while retaining understanding.</summary>
-    <category term="paper" />
-    <category term="multimodal" />
-    <category term="llm" />
-  </entry>
-  <entry>
-    <title>WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</title>
-    <id>https://arxiv.org/abs/2612.04359</id>
-    <link href="https://arxiv.org/abs/2612.04359" />
-    <updated>2026-12-02T18:59:51Z</updated>
-    <summary type="text">Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray…</summary>
-    <category term="paper" />
-    <category term="research" />
-  </entry>
-  <entry>
-    <title>Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</title>
-    <id>https://arxiv.org/abs/2612.04349</id>
-    <link href="https://arxiv.org/abs/2612.04349" />
-    <updated>2026-12-02T18:59:03Z</updated>
-    <summary type="text">Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.</summary>
-    <category term="paper" />
-    <category term="llm" />
-    <category term="multimodal" />
-  </entry>
-  <entry>
     <title>wrong-nebula/sculta</title>
     <id>https://github.com/wrong-nebula/sculta</id>
     <link href="https://github.com/wrong-nebula/sculta" />
@@ -975,24 +989,5 @@
     <summary type="text">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</summary>
     <category term="repo" />
     <category term="agents" />
-  </entry>
-  <entry>
-    <title>JeVLM: System 1.5 Made Easy for VLMs</title>
-    <id>https://arxiv.org/abs/2612.04177</id>
-    <link href="https://arxiv.org/abs/2612.04177" />
-    <updated>2026-12-02T17:05:05Z</updated>
-    <summary type="text">A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.</summary>
-    <category term="paper" />
-    <category term="llm" />
-    <category term="multimodal" />
-  </entry>
-  <entry>
-    <title>DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory</title>
-    <id>https://arxiv.org/abs/2612.04169</id>
-    <link href="https://arxiv.org/abs/2612.04169" />
-    <updated>2026-12-02T17:01:22Z</updated>
-    <summary type="text">DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.</summary>
-    <category term="paper" />
-    <category term="multimodal" />
   </entry>
 </feed>

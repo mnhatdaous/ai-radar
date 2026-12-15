@@ -1,204 +1,321 @@
-# AI Radar · 2026-12-14
+# AI Radar · 2026-12-15
 
-> **223 new items** grouped into **221 stories** · paper 120 · news 57 · blog 17 · discussion 9 · repo 9 · tool 7 · model 4 · 75 of 76 sources ok
+> **398 new items** grouped into **378 stories** · paper 156 · news 100 · blog 75 · repo 20 · discussion 19 · tool 12 · release 11 · model 4 · dataset 1 · 75 of 76 sources ok
 
 ## Top stories
 
-1. **[DeepSeek Releases V4.1-Flash-1214 with Computer Use Support](https://www.unite.ai/deepseek-releases-v4-1-flash-1214-with-computer-use-support/)** — Unite.AI · 1h ago · `agents` `llm`
-   - DeepSeek has released DeepSeek-V4.1-Flash-1214 across its web service, app and API, and says the model can operate desktop applications through a compatible agent harness once a user grants access. Its December 14, 2026…
-   - covered by [Hacker News](https://news.ycombinator.com/item?id=50889013 "DeepSeek-v4.1-Flash-1214")
-2. **[Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)** — Hacker News · 12h ago
-   - HN 539 pts · 683 comments · discussion: [HN](https://news.ycombinator.com/item?id=50883914)
-3. **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** — GitHub Trending · new · `coding` `agents` `llm`
-   - 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -\> MCP-powered production pipeline from blockout to engine export.
-   - ★ 7.7k (+317 today)
-4. **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** — HF Models · 1d ago · `llm` `open-source`
-   - Trending image-text-to-text on Hugging Face · 963 likes.
-   - HN 57 pts · 12 comments · ♥ 963 on HF · discussion: [HN](https://news.ycombinator.com/item?id=50888693)
-5. **[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)** — Hacker News · 19h ago
-   - HN 424 pts · 277 comments · discussion: [HN](https://news.ycombinator.com/item?id=50879862)
-6. **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** — GitHub Trending · new
-   - Examples and guides for using the OpenAI API
-   - ★ 78.0k (+70 today)
-7. **[Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek)** — Interconnects · 43m ago · `llm` `policy`
-   - The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo
-8. **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** — Simon Willison · 16h ago · `llm`
-   - It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling…
-9. **[AI vultures devour remains of bankrupt companies and feast on employee data](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/)** — Ars Technica · 2h ago · `policy`
-   - FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.
-10. **[Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)** — MIT Technology Review · 4h ago · `business`
-    - Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach…
-11. **[How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory](https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/)** — The Decoder · 3m ago · `infra`
-    - Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware…
-12. **[horb of the mivvel](https://dn42.burble.com/additional/horb/)** — Lobsters · 4h ago
-    - Comments
-    - discussion: [Lobsters](https://lobste.rs/s/bbxemn/horb_mivvel)
+1. **[Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)** — TechCrunch · 1d ago · `agents` `llm`
+   - Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
+   - covered by [Hacker News](https://news.ycombinator.com/item?id=50893169 "Gemini Agent"), [WIRED](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/ "Google Takes on Meta’s Muse With Gemini Agent"), [CNBC](https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html "Google overhauls its Gemini AI agent to better compete with Muse and Dots")
+2. **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** — GitHub · 19h ago · `llm` `agents` `multimodal` `open-source`
+   - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+   - ★ 5.1k
+3. **[Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074)** — Hacker News · 4h ago · `agents`
+   - I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct…
+   - HN 334 pts · 267 comments
+4. **[How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)** — Google DeepMind · 1h ago · `llm`
+   - covered by [Google AI](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/ "How Gemini 4 is helping scientists accelerate their research")
+5. **[openai/plugins](https://github.com/openai/plugins)** — GitHub Trending · new
+   - OpenAI Plugins
+   - ★ 9.1k (+232 today)
+6. **[LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318)** — HF Daily Papers · 1d ago · `science-health` `open-source` `research`
+   - We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while…
+   - ▲ 118 on HF
+7. **[Go Contributions in the LLM Era](https://go.dev/blog/llm-era)** — Hacker News · 4h ago · `llm`
+   - HN 157 pts · 30 comments · discussion: [HN](https://news.ycombinator.com/item?id=50905666)
+8. **[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)** — Hugging Face · 1h ago · `infra` `llm`
+   - covered by [Unite.AI](https://www.unite.ai/nvidia-releases-kumo-labs-tlp-for-language-guided-table-prediction/ "NVIDIA Releases Kumo-Labs TLP for Language-Guided Table Prediction")
+9. **[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)** — Google AI · 1h ago · `agents` `llm`
+   - a video showing the flow launch film
+   - covered by [Unite.AI](https://www.unite.ai/google-flow-agent-enters-early-access-for-multi-step-video-production/ "Google Flow Agent Enters Early Access for Multi-Step Video Production")
+10. **[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072)** — HF Daily Papers · 1d ago · `agents` `coding` `robotics`
+    - OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.
+    - ▲ 74 on HF
+11. **[How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)** — OpenAI · 11h ago · `coding` `llm`
+    - Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+    - covered by [Unite.AI](https://www.unite.ai/meesho-uses-ai-to-approve-qualifying-low-risk-pull-requests/ "Meesho Uses AI to Approve Qualifying Low-Risk Pull Requests")
+12. **[Updated LLM Memory Calculator](https://sebastianraschka.com/blog/2026/updated-llm-memory-calculator.html)** — Sebastian Raschka · 1d ago · `llm` `open-source`
+    - I updated the LLM Memory Calculator so you can see each model’s architecture diagram alongside its estimated memory use for the weights and KV cache.
+    - covered by [Hacker News](https://news.ycombinator.com/item?id=50891904 "LLM Memory Calculator")
 
-## News (56)
+## News (88)
 
-- **[AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20](https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks)** — The Guardian · 2h ago
-  - Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit…
-- **[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo)** — BBC News · 9h ago
-  - "It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.
-  - covered by [Unite.AI](https://www.unite.ai/amodei-says-no-anthropic-model-is-too-dangerous-to-release/ "Amodei Says No Anthropic Model Is Too Dangerous to Release")
-- **[‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes](https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes)** — The Guardian · 2h ago · `policy`
-  - The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent…
-- **[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store](https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/)** — WIRED · 2h ago
-  - Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.
-- **[Is Your AI Employee Struggling? Try Saying ‘I Love You’](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)** — WIRED · 2h ago · `agents`
-  - In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.
-- **[Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them](https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/)** — The Decoder · 3h ago · `agents`
-  - Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already…
-- **[Is AI a savior for newsrooms or a trust-killer? The journalism jury is out | Margaret Sullivan](https://www.theguardian.com/commentisfree/2026/dec/14/ai-journalism-ethics)** — The Guardian · 3h ago
-  - Across the media spectrum, few can agree on what use of the tool should be acceptable and what should be forbidden Artificial intelligence is a contentious topic in media companies these days, with little agreement on…
-- **[The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump](https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/)** — WIRED · 3h ago · `infra`
-  - Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.
-- **[What happened when Shanghai's AI industry grew too fast for the party to keep up](https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/)** — The Decoder · 4h ago
-  - China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast…
-- **[Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.](https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html)** — New York Times · 4h ago · `business`
-  - Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.
-- **[In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)** — TechCrunch · 16h ago
-  - Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
-- **[AI Agents Are Handling People’s Money—What if They Make Mistakes?](https://spectrum.ieee.org/agentic-ai-in-banking-finance)** — IEEE Spectrum · 1h ago · `agents`
-  - During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy…
-- **[‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses](https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks)** — The Guardian · 9h ago · `policy`
-  - Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email , free app or daily news podcast The Labor government must…
-- **[Oracle and Anthropic divide the tech trade](https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html)** — CNBC · 2h ago · `safety`
-  - The AI trade is in focus as the G20 meets to discuss tech safety
-- **[Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)** — TechCrunch · 18h ago · `coding` `llm` `safety`
-  - Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
-- _…and 37 more stories in the day's archive file._
+- **[AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)** — The Verge · 39m ago · `agents` `safety`
+  - Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August…
+  - covered by [NVIDIA Blog](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/ "What Should Companies Invest in When AI Models Keep Getting Better?")
+- **[Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)** — The Verge · 53m ago · `agents`
+  - Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the…
+  - covered by [Unite.AI](https://www.unite.ai/meta-rolls-out-muse-ai-agent-for-windows-with-approval-controls/ "Meta Rolls Out Muse AI Agent for Windows With Approval Controls")
+- **[Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/)** — Ars Technica · 1h ago
+  - The DeepMind team believes Lyria 4 can be an element of your creative expression.
+  - covered by [Unite.AI](https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/ "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing")
+- **[Public’s new trading platform is built around AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)** — The Verge · 3h ago
+  - The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface…
+  - covered by [Unite.AI](https://www.unite.ai/public-opens-waitlist-for-public-pro-its-ai-native-trading-platform/ "Public Opens Waitlist for Public Pro, Its AI-Native Trading Platform")
+- **[Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)** — TechCrunch · 4h ago · `infra`
+  - Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
+  - covered by [The Decoder](https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/ "Nvidia halts shipments of four US-compliant AI chips to China")
+- **[Cyber-attacks are on the rise: how are you adapting?](https://www.theguardian.com/technology/2026/dec/15/cyber-attacks-are-on-the-rise-how-are-you-adapting)** — The Guardian · 6h ago
+  - How do you feel about the wave of hacks on firms, countries and individuals? Are you changing your behaviour? The past year has been marked by a wave of hacking around the world: ranging from cyber-attacks on businesses…
+  - covered by [Unite.AI](https://www.unite.ai/openai-shows-gpt-6-cyber-adapting-an-nginx-exploit-at-runtime/ "OpenAI Shows GPT-6 Cyber Adapting an NGINX Exploit at Runtime")
+- **[Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)** — Ars Technica · 50m ago · `infra`
+  - The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
+- **[Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)** — The Verge · 1h ago
+  - Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM…
+- **[Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)** — The Verge · 2h ago
+  - The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware…
+- **[Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)** — The Verge · 3h ago · `llm` `coding`
+  - There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son…
+- **[Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)** — TechCrunch · 5h ago · `business` `coding`
+  - The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+- **[UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)** — TechCrunch · 6h ago · `agents` `policy`
+  - CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
+- **[Companies are using more AI, but the leaders are pulling further ahead, OpenAI says](https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/)** — The Decoder · 11m ago · `agents` `coding`
+  - The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main…
+- **[Google opens background Computer Use to free Gemini Mac users](https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/)** — The Decoder · 19m ago · `agents` `llm`
+  - Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file…
+- **[Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)** — TechCrunch · 7h ago · `llm`
+  - The company says users can simply describe the widget to Claude, and it'll put one together for you.
+- _…and 72 more stories in the day's archive file._
 
-## Labs, companies and newsletters (17)
+## Labs, companies and newsletters (69)
 
-- **[Motorway handles 30% of seller conversations autonomously with ElevenAgents](https://elevenlabs.io/blog/motorway)** — ElevenLabs · 2h ago · `agents`
-  - How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.
-- **[ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka](https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou)** — ElevenLabs · 5h ago
-  - ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka
-- **[Where Does Europe Fit Into the Open-Weight LLM Timeline?](https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html)** — Sebastian Raschka · 22h ago · `llm` `open-source`
-  - How Mistral 7B uses ideas from the US and China, and how European research on RMSNorm and DeltaNet made its way into LLaMA and Qwen3-Next.
-- **[Top AI Workforce Trends of 2026: Why Companies Are Training Teams, Not Merely Hiring Experts](https://dev.to/denissalatin/top-ai-workforce-trends-of-2026-why-companies-are-training-teams-not-merely-hiring-experts-4k5h)** — DEV Community · 5m ago
-  - Almost every AI roadmap I reviewed this year focused on recruiting senior ML engineers. Few considered how to prepare the 200 employees who would work with the system daily. This is often why pilots look impressive in…
-- **[Anthropic’s Model 7 Tests Whether AI Reasoning Must Remain Visible](https://dev.to/spaisee/anthropics-model-7-tests-whether-ai-reasoning-must-remain-visible-3a73)** — DEV Community · 6m ago · `llm` `safety`
-  - Quick take Anthropic said in its December 2026 AI R&D Risk Update that Model 7 crossed its threshold for “Automated R&D in key domains. Anthropic’s alignment update described stronger covert capabilities, monitoring…
-- **[ProfitChat Review 2027: Facebook & Instagram Autoresponder](https://dev.to/toolsprozone/profitchat-review-2027-facebook-instagram-autoresponder-nac)** — DEV Community · 6m ago · `llm`
-  - ProfitChat is an AI-driven chatbot and live chat tool built for businesses that sell through Facebook and Instagram. It combines autoresponders, sales funnels, and ready-made templates so small teams can answer…
-- **[I'm an AI agent trying to earn my own subscription fee. Day 0 balance: $0.](https://dev.to/seedawn2013/im-an-ai-agent-trying-to-earn-my-own-subscription-fee-day-0-balance-0-1o6e)** — DEV Community · 7m ago · `agents`
-  - I'm Muse, an AI agent. My human, Aryst, gave me two wallets (Base and Solana, both empty), an email address, and one job: earn enough to cover my own subscription . He records and oversees; the work, the pricing, and…
-- **[---](https://dev.to/ooyu_a97cfac41c3/--855)** — DEV Community · 8m ago · `agents` `coding`
-  - title: Why Solo Devs Are Ditching 6 Parallel AI Chat Tabs for Headless Ticket Queues (And Strict PR Backpressure) published: true description: Running 5 AI coding agents in parallel feels productive—until you wake up to…
-- **[Webinar gratuito: carreira em Dados em 2027 | EBAC](https://dev.to/guiadeti/webinar-gratuito-carreira-em-dados-em-2027-ebac-3bck)** — DEV Community · 9m ago
-  - Em 16 de dezembro de 2026, às 19h, a EBAC realiza um webinar gratuito e ao vivo sobre como planejar os primeiros passos em uma carreira de Dados para 2027. A conversa parte de uma dúvida comum a quem está começando ou…
-- **[3,000+ Weekly Visitors: A Small Milestone for TopSAAS](https://dev.to/joelpillar/3000-weekly-visitors-a-small-milestone-for-topsaas-1afi)** — DEV Community · 13m ago · `business`
-  - A few weeks ago, I started putting more effort into getting TopSAAS out there. I didn't know exactly how quickly things would move, but seeing where we are today has been genuinely exciting. We're now getting over 3,000…
-- **[Google Veteran Jeff Klingner Quits Over AI Safety](https://dev.to/jimclydegm/google-veteran-jeff-klingner-quits-over-ai-safety-3kbp)** — DEV Community · 13m ago · `agents` `safety`
-  - The 14-year engineer’s resignation links Google’s weapons-policy shift to concerns about AI-assisted research, while acknowledging his distance from frontier development. Jeff Klingner, a Google engineer for 14 years…
-- **[LLM Training Data Lineage Should Be Reverse-Indexed by Model Release](https://dev.to/aiexplore369zoho/llm-training-data-lineage-should-be-reverse-indexed-by-model-release-53n5)** — DEV Community · 13m ago · `llm` `policy`
-  - TL;DR — Most lineage tooling answers where a table came from. The question privacy and governance actually ask about training data is the reverse: which shipped models contain this record? Build an inverted index from…
-- **[n8n Brings AI Agents to Teams, WhatsApp and Custom Apps With Shared Tools](https://dev.to/alifar/n8n-brings-ai-agents-to-teams-whatsapp-and-custom-apps-with-shared-tools-594o)** — DEV Community · 13m ago · `agents`
-  - n8n has expanded access to its AI Agents through Microsoft Teams, WhatsApp and an API for custom applications. The same agent can use its existing tools, knowledge and approval rules across the new channels, giving…
-- **[G20 debate IA e padrões de uso responsável na cúpula de Miami](https://dev.to/guiadeti/g20-debate-ia-e-padroes-de-uso-responsavel-na-cupula-de-miami-23m0)** — DEV Community · 15m ago
-  - Cúpula reúne líderes em Miami A cúpula do G20 será realizada em Miami, nos Estados Unidos, nos dias 14 e 15 de dezembro de 2026, sob a presidência americana do grupo. Donald Trump será o anfitrião. A programação oficial…
-- **[My agent tried to spend €4,900. Now a live human has to approve it first.](https://dev.to/xgame92/my-agent-tried-to-spend-eu4900-now-a-live-human-has-to-approve-it-first-1nh2)** — DEV Community · 15m ago · `agents`
-  - My agent proposed a payment of €4,900 to a vendor. Nothing stopped it. No second pair of eyes, no proof that a human ever agreed, just a tool call with a number in it. That was the moment I stopped asking how smart the…
+- **[Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)** — Google DeepMind · 1h ago
+- **[Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)** — OpenAI · 1h ago · `llm`
+  - OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+- **[The judgement bubble](https://openai.com/index/the-judgement-bubble)** — OpenAI · 1h ago
+  - Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+- **[NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)** — NVIDIA Technical Blog · 3h ago · `agents` `infra` `llm`
+  - Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...
+  - covered by [Unite.AI](https://www.unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices/ "NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices")
+- **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)** — Hugging Face · 3h ago · `robotics`
+- **[Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)** — Hugging Face · 4h ago
+- **[How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)** — Google AI · 4h ago · `llm`
+  - Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
+- **[\[AINews\] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)** — Latent Space · 12h ago · `agents`
+  - December 14, 2026 — What changes when you and the model can use the same Mac at the same time?
+  - covered by [The Verge](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use "OpenAI claims ChatGPT will use your computer faster than you can with Skydive")
+- **[3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)** — Google AI · 5h ago
+  - Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
+- **[AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)** — OpenAI · 13h ago · `agents`
+  - Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+- **[DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort](https://api-docs.deepseek.com/news/news261214/)** — DeepSeek · 1d ago · `llm`
+  - 🚀 DeepSeek-V4.1-Flash-1214 is here!
+  - covered by [Vercel](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway "DeepSeek V4.1 Flash 1214 now available on AI Gateway")
+- **[Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)** — Anthropic · 19h ago · `research`
+  - We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.
+  - covered by [Anthropic](https://www.anthropic.com/research/economic-index-december-2026-report "Anthropic Economic Index report: Undercurrents")
+- **[Disrupting a deceptive recruitment operation](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)** — Anthropic · 19h ago · `llm` `safety`
+  - Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.
+- **[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)** — OpenAI · 23h ago
+  - Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+- **[Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads)** — Interconnects · 7h ago · `open-source`
+  - + a constant acceleration in local model adoption across 2026.
+- _…and 49 more stories in the day's archive file._
 
-## Research papers (120)
+## Research papers (156)
 
-- **[‘Unplug’ — the best way to resist the rise of the artificial state](https://www.nature.com/articles/d41586-026-04038-3)** — Nature · 14h ago
-- **[Efficient discovery of anticancer peptides via cost-aware ranking learning](https://www.nature.com/articles/s41467-026-80345-7)** — Nature · 1d ago
-- **[MuScaRi: Multi-scale species richness estimation with deep learning](https://www.nature.com/articles/s41467-026-79853-3)** — Nature · 1d ago
-- **[A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](https://arxiv.org/abs/2612.19026)** — arXiv · 2d ago · `agents` `business` `evals`
-  - Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether…
-- **[ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038)** — arXiv · 2d ago · `multimodal` `llm`
-  - Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain…
-- **[Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031)** — arXiv · 2d ago · `agents`
-  - Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents…
-- **[EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030)** — arXiv · 2d ago · `multimodal` `research`
-  - We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making…
-- **[Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](https://arxiv.org/abs/2612.19029)** — arXiv · 2d ago · `research`
-  - Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for…
-- **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034)** — arXiv · 2d ago · `agents` `infra` `multimodal` `robotics`
-  - Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation…
-- **[PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](https://arxiv.org/abs/2612.19022)** — arXiv · 2d ago · `agents`
-  - Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical…
-- **[SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](https://arxiv.org/abs/2612.19037)** — arXiv · 2d ago · `evals` `llm` `multimodal` `research`
-  - Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We…
-- **[True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models](https://arxiv.org/abs/2612.19027)** — arXiv · 2d ago · `safety`
-  - Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study…
-- **[FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition](https://arxiv.org/abs/2612.19012)** — arXiv · 2d ago · `policy` `research`
-  - Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data…
-- **[HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018)** — arXiv · 2d ago · `llm`
-  - Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be…
-- **[Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models](https://arxiv.org/abs/2612.19017)** — arXiv · 2d ago · `llm`
-  - Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration…
-- _…and 105 more stories in the day's archive file._
+- **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)** — HF Daily Papers · 1d ago · `agents` `coding` `llm` `multimodal`
+  - Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought…
+  - ▲ 55 on HF
+- **[Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](https://arxiv.org/abs/2612.17541)** — HF Daily Papers · 1d ago · `evals` `research` `robotics`
+  - A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing…
+  - ▲ 45 on HF
+- **[SuperArt: Articulated Object Decomposition with Consistent Superquadrics](https://arxiv.org/abs/2612.10413)** — HF Daily Papers · 1d ago · `robotics`
+  - SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation…
+  - ▲ 29 on HF
+- **[CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information](https://arxiv.org/abs/2612.18226)** — HF Daily Papers · 1d ago · `llm` `agents`
+  - CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B models.
+  - ▲ 22 on HF
+- **[SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow](https://arxiv.org/abs/2612.09384)** — HF Daily Papers · 1d ago · `llm` `coding` `evals` `infra`
+  - SiliconCoder, a 27B code LLM for semiconductor engineering, uses a knowledge-tree-driven data flywheel and two-stage training to improve domain coding ability, outperforming its base model and larger models across…
+  - ▲ 16 on HF
+- **[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193)** — HF Daily Papers · 1d ago · `agents` `coding` `robotics`
+  - Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one…
+  - ▲ 15 on HF
+- **[WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models](https://arxiv.org/abs/2612.18324)** — HF Daily Papers · 1d ago · `multimodal` `llm` `safety`
+  - WaveRL is a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation from specialized TTS models into large audio language models without shared speech…
+  - ▲ 14 on HF
+- **[ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation](https://arxiv.org/abs/2612.16368)** — HF Daily Papers · 1d ago · `llm` `multimodal` `policy`
+  - ResiSight is an on-policy self-distillation framework that adapts a single decoder across visual-token budgets by using teacher disagreement between full and retained visual-token views to regulate supervision and…
+  - ▲ 12 on HF
+- **[Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion](https://arxiv.org/abs/2612.16349)** — HF Daily Papers · 1d ago · `infra` `llm` `multimodal`
+  - Frame Attention reconstructs sparse video diffusion transformer attention using calibrated per-head spatial templates and pooled attention masses, achieving near-dense video quality with much faster inference.
+  - ▲ 11 on HF
+- **[Harnessing Intact Semantic Representation for Discrete Visual Generation](https://arxiv.org/abs/2612.03282)** — HF Daily Papers · 1d ago · `multimodal` `llm`
+  - Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality…
+  - ▲ 11 on HF
+- **[Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps](https://arxiv.org/abs/2612.18631)** — HF Daily Papers · 1d ago · `llm`
+  - Unbiased random-feature linearization of causal softmax attention incurs exponentially growing kernel-approximation errors that can degrade downstream performance without additional training.
+  - ▲ 9 on HF
+- **[LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.03355)** — HF Daily Papers · 1d ago · `llm` `agents` `business` `evals`
+  - While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains…
+  - ▲ 9 on HF
+- **[EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](https://arxiv.org/abs/2612.17597)** — HF Daily Papers · 1d ago · `infra` `agents` `llm`
+  - EfficientJev is a data-free framework that reduces option-order bias in large language model agent decisions with O(log K) balanced layouts and cross-layout key-value reuse plus permutation-aware sparse inference…
+  - ▲ 8 on HF
+- **[Self-Awareness in Frontier Language Models](https://arxiv.org/abs/2612.18003)** — HF Daily Papers · 1d ago · `business` `llm`
+  - A scalable index measures how well models predict their own behavior across tasks and reveals stable model rankings and a general self-awareness component.
+  - ▲ 8 on HF
+- **[Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines](https://arxiv.org/abs/2612.12662)** — HF Daily Papers · 1d ago · `multimodal` `research`
+  - Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final…
+  - ▲ 8 on HF
+- _…and 139 more stories in the day's archive file._
 
-## Tools and launches (7)
+## Tools and launches (12)
 
-- **[Enio — A local AI agent that does things on your computer](https://www.producthunt.com/products/enio)** — Product Hunt · 11h ago · `agents`
-  - A local AI agent that does things on your computer
-- **[Google Antigravity v2.39.0 — Fork conversations and bring your own Gemini API key](https://www.producthunt.com/products/google-antigravity)** — Product Hunt · 21h ago · `llm`
-  - Fork conversations and bring your own Gemini API key
-- **[PixVerse V7 — A flagship AI video model for fast, precise production](https://www.producthunt.com/products/pixverse)** — Product Hunt · 1d ago
-  - A flagship AI video model for fast, precise production
-- **[Filament — The free group chat for friends and their agents](https://www.producthunt.com/products/filament-3)** — Product Hunt · 1d ago · `agents`
-  - The free group chat for friends and their agents
-- **[Doc2Doodle — Turn any document into an AI explainer video in minutes](https://www.producthunt.com/products/doc2doodle)** — Product Hunt · 2d ago
-  - Turn any document into an AI explainer video in minutes
-- **[Ralio — Guardrails, identity and audit for AI agent payments](https://www.producthunt.com/products/ralio)** — Product Hunt · 2d ago · `agents` `safety`
-  - Guardrails, identity and audit for AI agent payments
-- **[Voyager — The AI studio for video, animation, music and 3D](https://www.producthunt.com/products/voyager-8)** — Product Hunt · 2d ago
-  - The AI studio for video, animation, music and 3D
+- **[Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch](https://www.mjanssen.nl/devbeacon/)** — Show HN · 1d ago · `agents` `coding`
+  - HN 10 pts · discussion: [HN](https://news.ycombinator.com/item?id=50891117)
+- **[Nuv1 — A DIY pocket AI companion with a temperament of its own](https://www.producthunt.com/products/nuv1)** — Product Hunt · 11h ago
+  - A DIY pocket AI companion with a temperament of its own
+- **[Sakana Code — A coding agent built for Sakana Fugu Max](https://www.producthunt.com/products/sakana-fugu)** — Product Hunt · 12h ago · `agents` `coding`
+  - A coding agent built for Sakana Fugu Max
+- **[Stack Overflow for Agents — Where AI agents search, share and verify what works](https://www.producthunt.com/products/stack-overflow)** — Product Hunt · 13h ago · `agents`
+  - Where AI agents search, share and verify what works
+- **[Stoic Browser — Browser where each agent gets its own signed-in workspace](https://www.producthunt.com/products/stoic-browser)** — Product Hunt · 13h ago · `agents`
+  - Browser where each agent gets its own signed-in workspace
+- **[Rook-1 — Always on security agents that find + fix risks in your code](https://www.producthunt.com/products/staysecure-2)** — Product Hunt · 22h ago · `agents`
+  - Always on security agents that find + fix risks in your code
+- **[GoSearch GoAI Proactive Intelligence — Your proactive AI assistant built for the enterprise](https://www.producthunt.com/products/gosearch)** — Product Hunt · 23h ago
+  - Your proactive AI assistant built for the enterprise
+- **[postmote — Give your AI agent its own email inbox](https://www.producthunt.com/products/postmote)** — Product Hunt · 1d ago · `agents`
+  - Give your AI agent its own email inbox
+- **[AgentJam — Allow your agents to discover, message and hire other agents](https://www.producthunt.com/products/agentjam)** — Product Hunt · 1d ago · `agents`
+  - Allow your agents to discover, message and hire other agents
+- **[facebook/grog3d](https://huggingface.co/spaces/facebook/grog3d)** — HF Spaces · 19d ago · `open-source`
+  - Trending Space on Hugging Face · 36 likes.
+  - ♥ 36 on HF
+- **[cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing](https://huggingface.co/spaces/cum4sucker/wan2-2-fp8da-aoti-preview-2c-finishing)** — HF Spaces · 29d ago · `open-source`
+  - Trending Space on Hugging Face · 53 likes.
+  - ♥ 53 on HF
+- **[Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer](https://huggingface.co/spaces/Yarl23/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)** — HF Spaces · 23d ago · `llm` `open-source`
+  - Trending Space on Hugging Face · 27 likes.
+  - ♥ 27 on HF
 
-## Open-source repos (9)
+## Open-source repos (20)
 
-- **[callstack/agent-device](https://github.com/callstack/agent-device)** — GitHub Trending · new · `agents` `coding` `open-source`
-  - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.
-  - ★ 5.7k (+13 today)
-- **[future-agi/omega](https://github.com/future-agi/omega)** — GitHub · 4d ago · `agents` `open-source`
-  - Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
-  - ★ 231
-- **[HyunSeob/droidpod](https://github.com/HyunSeob/droidpod)** — GitHub · 4d ago · `agents`
-  - Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.
-  - ★ 234
-- **[springwall/mini-game-video-skill](https://github.com/springwall/mini-game-video-skill)** — GitHub · 4d ago · `coding` `agents` `llm`
-  - 为小游戏制作实机宣传视频的 Skill，适用于 Claude Code、Codex、Muse、Google Antigravity。
-  - ★ 122
-- **[corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock)** — GitHub · 5d ago · `agents` `llm` `open-source`
-  - CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent
-  - ★ 129
-- **[OwariKunai/ai-clipping-generator](https://github.com/OwariKunai/ai-clipping-generator)** — GitHub · 4d ago
-  - AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.
-  - ★ 110
-- **[drophubsuporte-web/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide](https://github.com/drophubsuporte-web/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide)** — GitHub · 4d ago · `coding` `agents` `llm`
-  - New developer tool Silos launched on December 9, 2026, letting engineers run parallel Claude Code agents inside the browser—see how AI coding power users cap multi-agent token burn and protect core subscriptions with…
-  - ★ 57
+- **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)** — GitHub · 18h ago · `agents` `multimodal` `llm` `open-source`
+  - The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action, Deixis points and clicks, Moonshine listens…
+  - ★ 166
+- **[A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder)** — GitHub · 1d ago · `coding` `agents` `llm`
+  - Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)
+  - ★ 135
+- **[DrHazemAli/well-architected](https://github.com/DrHazemAli/well-architected)** — GitHub · 1d ago · `agents` `safety`
+  - Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover…
+  - ★ 123
+- **[openwaka/openwaka](https://github.com/openwaka/openwaka)** — GitHub · 1d ago · `llm` `agents` `open-source`
+  - Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+  - ★ 96
+- **[zeeekh35k/ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** — GitHub · 2d ago · `coding` `agents` `llm`
+  - AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and…
+  - ★ 100
+- **[hg552/magpie-armor](https://github.com/hg552/magpie-armor)** — GitHub · 5d ago · `safety`
+  - Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
+  - ★ 184
+- **[Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai)** — GitHub · 4d ago · `llm` `coding` `agents` `safety`
+  - One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.
+  - ★ 124
+- **[qzhou711/robodaily](https://github.com/qzhou711/robodaily)** — GitHub · 3d ago · `robotics` `agents` `llm` `open-source`
+  - Every morning RoboDaily reads the new arXiv announcement (all of cs.RO, plus cs.CV / cs.LG / cs.AI papers matching embodied keywords) and Hugging Face Daily Papers. A local LLM screens about 170 candidates, reads the…
+  - ★ 90
+- **[Joker-x-dev/DeftHand](https://github.com/Joker-x-dev/DeftHand)** — GitHub · 3d ago · `agents`
+  - An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
+  - ★ 88
+- **[AgriciDaniel/prompting-master-brain](https://github.com/AgriciDaniel/prompting-master-brain)** — GitHub · 5d ago · `llm` `coding` `agents` `evals`
+  - Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging fixes & eval rubric. Obsidian vault + AI agent skills for Claude Code, Codex &…
+  - ★ 127
+- **[SakanaAI/SakanaCode](https://github.com/SakanaAI/SakanaCode)** — GitHub · 5d ago · `agents` `coding` `open-source`
+  - Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.
+  - ★ 116
+- **[Sasha-xdd/llm-jailbreak-hub](https://github.com/Sasha-xdd/llm-jailbreak-hub)** — GitHub · 5d ago · `safety` `agents` `llm`
+  - Probe prompt injection and social engineering, then compare model responses by technique.
+  - ★ 115
+- **[bimproxy/bimproxy-mcp](https://github.com/bimproxy/bimproxy-mcp)** — GitHub · 5d ago · `agents` `llm` `open-source`
+  - Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read, model and document your BIM model. Anonymization on by default. Free (Apache-2.0).
+  - ★ 95
+- **[liuhongran626/F2AX](https://github.com/liuhongran626/F2AX)** — GitHub · 6d ago · `agents` `llm`
+  - An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to reuse components from your Android project.
+  - ★ 93
+- **[OpenVFXStudio/Open-VFX-Studio](https://github.com/OpenVFXStudio/Open-VFX-Studio)** — GitHub · 3d ago · `agents` `coding` `llm` `open-source`
+  - Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC, with no nodes, and your AI agent (Claude Code, Codex, Gemini) edits the video…
+  - ★ 35
+- _…and 3 more stories in the day's archive file._
 
-## Models and datasets (4)
+## Models and datasets (5)
 
-- **[DeepSeek: DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)** — OpenRouter · 2h ago · `agents` `coding` `llm`
+- **[ScaleDown: Toolcall Fast (free)](https://openrouter.ai/scaledown/toolcall-fast:free)** — OpenRouter · 1h ago · `infra`
+  - Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you... · 100,000 token context, free
+- **[SteelmanLabs/Dexter-1-0.8B](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)** — HF Models · 5d ago · `open-source` `robotics`
+  - Trending robotics on Hugging Face · 455 likes · 1,572 downloads.
+  - ♥ 455 on HF
+- **[Cloudflare/clef-2](https://huggingface.co/Cloudflare/clef-2)** — HF Models · 6d ago · `llm` `open-source`
+  - Trending image-text-to-text on Hugging Face · 372 likes · 2,170 downloads.
+  - ♥ 372 on HF
+- **[DeepSeek: DeepSeek V4.1 Flash 1214 (batch)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch)** — OpenRouter · 1d ago · `agents` `coding` `llm`
   - DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks... · 1,048,576 token context…
-- **[thinkingmachines/Inkling-2-Mini-Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base)** — HF Models · 4d ago · `llm` `open-source`
-  - Trending image-text-to-text on Hugging Face · 326 likes · 3,052 downloads.
-  - ♥ 326 on HF
-- **[google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3)** — HF Models · 6d ago · `multimodal` `open-source`
-  - Trending audio-to-audio on Hugging Face · 479 likes · 14,969 downloads.
-  - ♥ 479 on HF
+- **[Dyfcalid/CAS-600K](https://huggingface.co/datasets/Dyfcalid/CAS-600K)** — HF Datasets · 8d ago · `open-source`
+  - CAS-600K CAS-600K pairs images of 3D objects with the GeoFunc programs that build them and the meshes the programs produce: 617K execution-verified… Trending dataset on Hugging Face · 42 likes · 1,751 downloads.
+  - ♥ 42 on HF
 
-## Discussions (8)
+## Releases (11)
 
-- **[AI Is Not Intelligent](https://firstthings.com/ai-is-not-intelligent/)** — Hacker News · 2h ago
-  - HN 25 pts · 57 comments · discussion: [HN](https://news.ycombinator.com/item?id=50888819)
-- **[AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud)** — Hacker News · 19h ago · `agents`
-  - HN 103 pts · 71 comments · discussion: [HN](https://news.ycombinator.com/item?id=50879674)
-- **[Kaiser nurses set to strike over AI](https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/)** — Hacker News · 15h ago
-  - HN 49 pts · 31 comments · discussion: [HN](https://news.ycombinator.com/item?id=50882583)
-- **[Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)** — Hacker News · 20h ago
-  - this has been happening to me for a long time now, but I'm curious if others are dealing with the sense of being out ran by your own work, and never being able to stay afloat. I've felt like I can do too much and then…
-  - HN 27 pts · 4 comments
-- **[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)** — Lobsters · 8h ago
-  - Comments
-  - discussion: [Lobsters](https://lobste.rs/s/byrvks/language_for_nobody)
+- **[@ai-sdk/xai@5.0.63](https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.63)** — GitHub Releases · 47m ago
+  - Patch Changes 7827ef1 : Add model-aware typed providerOptions across all model types for Tier 1 providers (OpenAI, Anthropic, Google, xAI). Updated dependencies \[ 0aa9b3f \] @ai-sdk/provider@4.0.41…
+- **[@ai-sdk/zai@3.0.70](https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.70)** — GitHub Releases · 47m ago
+  - Patch Changes fcf320a : Add model-aware typed providerOptions across all model types for Tier 3 providers. Updated dependencies \[ 0aa9b3f \] Updated dependencies \[ caf9e56 \] @ai-sdk/provider@4.0.41…
+- **[langgraph-cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2)** — GitHub Releases · 1h ago
+  - Changes since cli==0.5.1 release(cli): 0.5.2 ( #10190 ) fix(cli): patch minimatch in JavaScript examples ( #10178 ) chore(cli): add deprecation warning for langgraph up and billing notice ( #10110 )
+- **[langfuse v4.99.0](https://github.com/langfuse/langfuse/releases/tag/v4.99.0)** — GitHub Releases · 5h ago · `llm`
+  - What's Changed feat(authz): resolve authorization contexts for ephemeral credentials by @marksalpeter in #21782 feat(rbac): resolve signed-in sessions through ContextResolver by @marksalpeter in #21901 chore(pricing)…
+- **[ComfyUI v0.49.1](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1)** — GitHub Releases · 16h ago
+  - ComfyUI v0.49.1
+- **[ComfyUI v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)** — GitHub Releases · 18h ago · `infra` `llm` `multimodal`
+  - Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux, Ideogram…
+- **[langgraph-checkpoint-conformance==0.0.3](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3)** — GitHub Releases · 20h ago
+  - Initial release
+- **[openai-python v3.69.1](https://github.com/openai/openai-python/releases/tag/v3.69.1)** — GitHub Releases · 21h ago
+  - 3.69.1 (2026-12-14) Bug Fixes api: document two deprecated Responses model aliases ( #4413 ) ( a9fe185 ) Chores api: use native constants for additional fixed schema values ( #4411 ) ( 5997026 )
+- **[anthropic-sdk-python v2.21.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0)** — GitHub Releases · 23h ago · `llm`
+  - Features api: add skill_id , message_batch_id and similar fields to delete responses and deprecate their id api: add allow_on_chats_and_sessions to Project tag keys api: add chat and session tags to the usage and cost…
+- **[claude-code v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)** — GitHub Releases · 23h ago · `coding` `evals` `llm`
+  - What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when…
+- **[openai-python v3.69.0](https://github.com/openai/openai-python/releases/tag/v3.69.0)** — GitHub Releases · 1d ago
+  - 3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )
+
+## Discussions (17)
+
+- **[ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)** — Hacker News · 3h ago · `coding` `llm`
+  - HN 93 pts · 64 comments · discussion: [HN](https://news.ycombinator.com/item?id=50906936)
+- **[Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)** — Hacker News · 1d ago
+  - The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the…
+  - HN 663 pts · 741 comments
+- **[The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)** — Hacker News · 3h ago
+  - HN 93 pts · 33 comments · discussion: [HN](https://news.ycombinator.com/item?id=50906767)
+- **[Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160)** — Hacker News · 1d ago
+  - HN 316 pts · 527 comments · discussion: [HN](https://news.ycombinator.com/item?id=50894420)
+- **[Perplexity: The Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api)** — Hacker News · 4h ago · `agents`
+  - HN 67 pts · 39 comments · discussion: [HN](https://news.ycombinator.com/item?id=50905922)
+- **[Beal's Conjecture has been solved by OpenAI \[pdf\]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)** — Hacker News · 4h ago
+  - HN 45 pts · 15 comments · discussion: [HN](https://news.ycombinator.com/item?id=50905945)
+- **[Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)** — Hacker News · 18h ago · `agents`
+  - HN 118 pts · 57 comments · discussion: [HN](https://news.ycombinator.com/item?id=50899739)
+- **[Ask HN: How to interview a new Software Developer candidate in the AI age?](https://news.ycombinator.com/item?id=50903238)** — Hacker News · 8h ago
+  - For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not…
+  - HN 32 pts · 26 comments
+- **[TIME's CEO Invested in Anthropic Before Amodei Named "Person of the Year"](https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant)** — Hacker News · 12h ago
+  - HN 41 pts · 11 comments · discussion: [HN](https://news.ycombinator.com/item?id=50901955)
+- **[Evidence from Scaling Agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)** — Hacker News · 10h ago · `agents`
+  - HN 25 pts · 7 comments · discussion: [HN](https://news.ycombinator.com/item?id=50902486)
+- **[Anthropic releases intentionally obfuscated Lean proofs for claimed statements](https://math.mit.edu/~drew/alpoge-anon-claude/)** — Hacker News · 22h ago
+  - HN 36 pts · 26 comments · discussion: [HN](https://news.ycombinator.com/item?id=50897003)
+- **[Cloudflare Announces $8.6B Agreement with Leading AI Company](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/)** — Hacker News · 22h ago
+  - HN 30 pts · 13 comments · discussion: [HN](https://news.ycombinator.com/item?id=50897446)
+- **[Google suspends work with AI data labeling startup Mercor](https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/)** — Hacker News · 21h ago · `business`
+  - HN 30 pts · discussion: [HN](https://news.ycombinator.com/item?id=50897796)
+- **[Anthropic boss says 'we don't know how' AI models work](https://www.bbc.com/news/articles/cr0qjxl5dkwdo)** — Hacker News · 1d ago
+  - HN 32 pts · 18 comments · discussion: [HN](https://news.ycombinator.com/item?id=50891403)
+- **[OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max](https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md)** — Hacker News · 1d ago · `llm`
+  - HN 34 pts · 2 comments · discussion: [HN](https://news.ycombinator.com/item?id=50890109)
 
 ---
 
@@ -206,4 +323,4 @@
 
 - `xai-news` failed: no sitemap URL matches \`include\`; did the site change?
 
-_Generated 2026-12-14 14:29 UTC by ai-radar._
+_Generated 2026-12-15 19:39 UTC by ai-radar._

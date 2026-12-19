@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar · 2026-12-04</title>
+<meta name="description" content="A daily digest of AI news, research, tools, models and repos.">
+<link rel="alternate" type="application/atom+xml" title="AI Radar" href="ai-radar.atom">
+<style>
+:root { color-scheme: light dark; --bg: #fff; --fg: #1b1b1f; --muted: #5f6368;
+  --line: #e4e4e7; --chip: #f1f3f4; --accent: #0b57d0; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --fg: #e6e6e6; --muted: #9aa0a6; --line: #2c2c2e; --chip: #26282b;
+    --accent: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 1rem 4rem; }
+header.top { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline;
+  justify-content: space-between; padding: 1.2rem 0 .7rem; border-bottom: 1px solid var(--line); }
+header.top .brand { font-weight: 700; font-size: 1.1rem; color: var(--fg); }
+header.top nav { display: flex; gap: 1rem; font-size: .92rem; }
+h1 { font-size: 1.5rem; margin: 1.2rem 0 .4rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .4rem; padding-bottom: .3rem;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+h3 { font-size: 1rem; margin: 1.6rem 0 .3rem; }
+blockquote { margin: .5rem 0 1rem; padding: .6rem .9rem; background: var(--chip);
+  border-radius: 8px; color: var(--muted); font-size: .92rem; }
+blockquote p { margin: 0; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: .7rem 0; }
+li > ul { list-style: none; padding-left: 0; margin: .15rem 0 0; color: var(--muted);
+  font-size: .9rem; }
+li > ul > li { margin: .1rem 0; }
+code { font: inherit; font-size: .76rem; background: var(--chip); padding: .05rem .45rem;
+  border-radius: 999px; color: var(--muted); }
+.jump { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .9rem 0; font-size: .9rem; }
+.tools { margin: 1rem 0 .2rem; }
+input[type=search] { width: 100%; padding: .55rem .8rem; font: inherit; color: var(--fg);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+.pager { display: flex; justify-content: space-between; margin: 1.4rem 0; font-size: .92rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .85rem; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line);
+  vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td:first-child { white-space: nowrap; }
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">AI Radar</a><nav><a href="digests.html">Digests</a> <a href="ai-radar.atom">Feed</a> <a href="https://github.com/mnhatdaous/ai-radar">GitHub</a></nav></header>
+<div class="pager"><a href="2026-12-02.html">← 2026-12-02</a><a href="2026-12-05.html">2026-12-05 →</a></div><div class="tools"><input id="q" type="search" placeholder="Filter this page…" aria-label="Filter this page" autocomplete="off"></div><nav class="jump"><a href="#top-stories">Top stories</a><a href="#news-87">News (87)</a><a href="#labs-companies-and-newsletters-56">Labs, companies and newsletters (56)</a><a href="#research-papers-150">Research papers (150)</a><a href="#tools-and-launches-15">Tools and launches (15)</a><a href="#open-source-repos-31">Open-source repos (31)</a><a href="#models-and-datasets-7">Models and datasets (7)</a><a href="#releases-10">Releases (10)</a><a href="#discussions-13">Discussions (13)</a></nav><main id="digest"><h1>AI Radar · 2026-12-04</h1>
+<blockquote>
+<p><strong>384 new items</strong> grouped into <strong>369 stories</strong> · paper 150 · news 98 · blog 60 · repo 31 · tool 15 · discussion 13 · release 10 · model 6 · dataset 1 · 75 of 76 sources ok</p>
+</blockquote>
+<h2 id="top-stories">Top stories</h2>
+<ol>
+<li><strong><a href="https://arxiv.org/abs/2612.04349">Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>multimodal</code>
+<ul>
+<li>Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.</li>
+<li>▲ 59 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.04362">EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</a></strong> — HF Daily Papers · 1d ago · <code>evals</code> <code>research</code> <code>robotics</code>
+<ul>
+<li>Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce…</li>
+<li>▲ 184 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/">Redmond WA Police secretly implemented AI mass surveillance</a></strong> — Hacker News · 4h ago
+<ul>
+<li>HN 218 pts · 202 comments · discussion: <a href="https://news.ycombinator.com/item?id=50752383">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://ai-killchain.airwars.org/">A fictional, and simplified, account of an AI-enabled attack</a></strong> — Hacker News · 16h ago
+<ul>
+<li>HN 533 pts · 412 comments · discussion: <a href="https://news.ycombinator.com/item?id=50742477">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://mistral.ai/news/mistral-crash-dynamics/">Introducing Mistral Crash Dynamics.</a></strong> — Mistral AI · 13h ago · <code>llm</code>
+<ul>
+<li>Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.</li>
+<li>covered by <a href="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/" title="Mistral AI applies language model architecture to vehicle crash physics">The Decoder</a></li>
+</ul>
+</li>
+<li><strong><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">Introducing mid-conversation instructions in the Gemini API</a></strong> — Google AI · 7h ago · <code>llm</code>
+<ul>
+<li>Mid-conversation instruction and tool changes preview</li>
+<li>covered by <a href="https://www.unite.ai/google-adds-mid-conversation-instructions-to-gemini-api-preserving-cache/" title="Google Adds Mid-Conversation Instructions to Gemini API, Preserving Cache">Unite.AI</a></li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</a></strong> — Hugging Face · 9h ago · <code>llm</code> <code>multimodal</code>
+<ul>
+<li>covered by <a href="https://allenai.org/blog/molmo3" title="Molmo 3: Bringing 3D understanding and grounding to an open vision-language model">Ai2</a></li>
+</ul>
+</li>
+<li><strong><a href="https://openai.com/index/joint-statement-post-quantum-cryptography">Joint statement on transition to post-quantum cryptography</a></strong> — OpenAI · 1d ago
+<ul>
+<li>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</li>
+<li>covered by <a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" title="[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now">Latent Space</a>, <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" title="Joint statement on transition to post-quantum cryptography">Anthropic</a></li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/">Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</a></strong> — TechCrunch · 37m ago · <code>infra</code> <code>policy</code>
+<ul>
+<li>Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</li>
+<li>covered by <a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/" title="Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling">TechCrunch</a>, <a href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html" title="Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks">CNBC</a></li>
+</ul>
+</li>
+<li><strong><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/">Amazon tightens safety rules after AI toys teach kids about knives and sex</a></strong> — Ars Technica · 3h ago · <code>llm</code> <code>safety</code>
+<ul>
+<li>Chatbot-powered toys need &quot;pre-approval,&quot; content filtering before being sold.</li>
+<li>covered by <a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" title="Amazon bans AI toys that taught kids about bondage and finding knives">The Verge</a></li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/PrivateInverter/ComfyUI">PrivateInverter/ComfyUI</a></strong> — GitHub · 1d ago · <code>multimodal</code>
+<ul>
+<li>Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.</li>
+<li>★ 214</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.03144">The Riemann Hypothesis for humans</a></strong> — Lobsters · 5h ago
+<ul>
+<li>Comments</li>
+<li>discussion: <a href="https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans">Lobsters</a></li>
+</ul>
+</li>
+</ol>
+<h2 id="news-87">News (87)</h2>
+<ul>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate">OpenAI slapped with a human rights complaint over its climate pollution</a></strong> — The Verge · 4h ago · <code>infra</code> <code>science-health</code>
+<ul>
+<li>OpenAI is failing to prevent &quot;human rights harms&quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…</li>
+<li>covered by <a href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/" title="New Human Rights Complaint Targets OpenAI’s Emissions">WIRED</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Google has a new game-making tool for ‘co-creation’ with AI</a></strong> — The Verge · 7h ago · <code>llm</code>
+<ul>
+<li>Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for &quot;co-creation with AI,&quot; according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build…</li>
+<li>covered by <a href="https://www.unite.ai/google-announces-pillowfort-for-ai-assisted-game-creation/" title="Google Announces Pillowfort for AI-Assisted Game Creation">Unite.AI</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test">My AI shopping agent failed me on Black Friday</a></strong> — The Verge · 7h ago · <code>agents</code>
+<ul>
+<li>Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could…</li>
+<li>covered by <a href="https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html" title="AI shopping agents surge in popularity, but Black Friday sales were largely a dud">CNBC</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</a></strong> — The Verge · 14h ago
+<ul>
+<li>An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving…</li>
+<li>covered by <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption" title="‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption">The Guardian</a></li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/">Jensen Huang lied to Congress and should be prosecuted, Warren says</a></strong> — TechCrunch · 59m ago · <code>policy</code>
+<ul>
+<li>The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress">Silicon Valley, is this your king?</a></strong> — The Verge · 1h ago · <code>infra</code> <code>policy</code>
+<ul>
+<li>You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors">Rumors of the encryption AI apocalypse keep coming</a></strong> — The Verge · 2h ago
+<ul>
+<li>The warnings have become dire. &quot;Do not ignore this. Do not underestimate it,&quot; Cloudflare CEO Matthew Prince wrote on X. &quot;hearing … it's probably over for [Bitcoin],&quot; read a popular X post. More advanced encryption…</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">Vibe-coding startups look to advertising for growth, but spam risks loom</a></strong> — TechCrunch · 2h ago · <code>coding</code> <code>business</code>
+<ul>
+<li>Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/">The most important indicator in AI hasn’t turned red yet</a></strong> — TechCrunch · 5h ago · <code>infra</code>
+<ul>
+<li>Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</li>
+</ul>
+</li>
+<li><strong><a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</a></strong> — Ars Technica · 6h ago · <code>infra</code> <code>policy</code>
+<ul>
+<li>Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/">‘The board did not ask me to leave,’ Jensen Huang says</a></strong> — TechCrunch · 7h ago · <code>infra</code>
+<ul>
+<li>Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase">LinkedIn still has a ton of AI posts</a></strong> — The Verge · 7h ago · <code>llm</code>
+<ul>
+<li>The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg…</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/">Huang explains why Nvidia banned Megaspeed in June 2025</a></strong> — TechCrunch · 8h ago · <code>infra</code>
+<ul>
+<li>Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen…</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/">Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup</a></strong> — TechCrunch · 8h ago · <code>business</code>
+<ul>
+<li>Aikido's revenue has grown 400% in 10 months to about $100 million.</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/">Warren tears into Nvidia’s Huang over China chip sales and Trump ties</a></strong> — TechCrunch · 9h ago · <code>infra</code>
+<ul>
+<li>Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption…</li>
+</ul>
+</li>
+<li><em>…and 70 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="labs-companies-and-newsletters-56">Labs, companies and newsletters (56)</h2>
+<ul>
+<li><strong><a href="https://openai.com/business/customer-stories/intuit">Intuit and OpenAI build NightFalcon to secure complex workflows</a></strong> — OpenAI · 11h ago
+<ul>
+<li>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</li>
+</ul>
+</li>
+<li><strong><a href="https://openai.com/index/how-we-measure-alignment">How we measure alignment</a></strong> — OpenAI · 13h ago · <code>safety</code> <code>evals</code>
+<ul>
+<li>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</li>
+</ul>
+</li>
+<li><strong><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: Our most capable open model for health AI developers</a></strong> — Google Research · 8h ago · <code>science-health</code>
+<ul>
+<li>Generative AI</li>
+</ul>
+</li>
+<li><strong><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/">The latest AI news we announced in November 2026</a></strong> — Google AI · 8h ago · <code>llm</code>
+<ul>
+<li>iframe showing a hero asset moving through image cards depicting different AI news updates</li>
+</ul>
+</li>
+<li><strong><a href="https://openai.com/business/customer-stories/pillsbury">Pillsbury is rethinking access to its collective legal knowledge</a></strong> — OpenAI · 17h ago
+<ul>
+<li>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</li>
+</ul>
+</li>
+<li><strong><a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/">3 Gemini holiday trends — and prompts to try</a></strong> — Google AI · 11h ago · <code>llm</code>
+<ul>
+<li>Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.anthropic.com/research/honeytokens">Containing AI agents with honeytokens</a></strong> — Anthropic · 1d ago · <code>agents</code> <code>infra</code>
+<ul>
+<li>We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.</li>
+</ul>
+</li>
+<li><strong><a href="https://www.anthropic.com/research/2026-midterms">Looking back on the 2026 midterms</a></strong> — Anthropic · 1d ago · <code>llm</code>
+<ul>
+<li>We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.</li>
+</ul>
+</li>
+<li><strong><a href="https://blogs.nvidia.com/blog/grid-data-centers/">Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid</a></strong> — NVIDIA Blog · 1h ago · <code>infra</code>
+<ul>
+<li>The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a…</li>
+</ul>
+</li>
+<li><strong><a href="https://openai.com/business/customer-stories/leave-a-nest">How Leave a Nest’s CIO caught an outdated slide with his dot</a></strong> — OpenAI · 1d ago
+<ul>
+<li>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</li>
+</ul>
+</li>
+<li><strong><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">Quoting Matthew Prince</a></strong> — Simon Willison · 20h ago
+<ul>
+<li>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more…</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</a></strong> — Hugging Face · 20h ago</li>
+<li><strong><a href="https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/">Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile</a></strong> — NVIDIA Technical Blog · 7h ago · <code>infra</code>
+<ul>
+<li>NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....</li>
+</ul>
+</li>
+<li><strong><a href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/">How to Validate an AI Factory Software Stack Ahead of Hardware Delivery</a></strong> — NVIDIA Technical Blog · 7h ago · <code>infra</code>
+<ul>
+<li>Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...</li>
+</ul>
+</li>
+<li><strong><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/">NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench</a></strong> — NVIDIA Blog · 9h ago · <code>agents</code> <code>infra</code> <code>science-health</code>
+<ul>
+<li>At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a…</li>
+</ul>
+</li>
+<li><em>…and 37 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="research-papers-150">Research papers (150)</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.04359">WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</a></strong> — HF Daily Papers · 1d ago · <code>research</code>
+<ul>
+<li>Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in…</li>
+<li>▲ 40 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.04169">DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory</a></strong> — HF Daily Papers · 1d ago · <code>multimodal</code>
+<ul>
+<li>DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.</li>
+<li>▲ 40 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.03216">Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model</a></strong> — HF Daily Papers · 1d ago · <code>multimodal</code> <code>llm</code>
+<ul>
+<li>Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a…</li>
+<li>▲ 91 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.01618">WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>multimodal</code>
+<ul>
+<li>WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and…</li>
+<li>▲ 68 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.03900">DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models</a></strong> — HF Daily Papers · 1d ago · <code>multimodal</code>
+<ul>
+<li>DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients…</li>
+<li>▲ 62 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.04177">JeVLM: System 1.5 Made Easy for VLMs</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>multimodal</code>
+<ul>
+<li>A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.</li>
+<li>▲ 20 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.01413">3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>agents</code> <code>evals</code> <code>multimodal</code>
+<ul>
+<li>A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce…</li>
+<li>▲ 55 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.02557">Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a></strong> — HF Daily Papers · 1d ago · <code>agents</code> <code>llm</code> <code>open-source</code> <code>research</code>
+<ul>
+<li>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa…</li>
+<li>▲ 45 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.02018">PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization</a></strong> — HF Daily Papers · 1d ago · <code>agents</code> <code>evals</code> <code>multimodal</code>
+<ul>
+<li>A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.</li>
+<li>▲ 34 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2611.36706">MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution</a></strong> — HF Daily Papers · 1d ago · <code>agents</code>
+<ul>
+<li>Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning…</li>
+<li>▲ 33 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.02632">fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>multimodal</code> <code>research</code>
+<ul>
+<li>Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling…</li>
+<li>▲ 28 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.00589">VERVE: Verified Visual Search</a></strong> — HF Daily Papers · 1d ago · <code>evals</code> <code>research</code>
+<ul>
+<li>Recent visual search methods improve perception in high-resolution images, but these gains can come at a cost: reduced ability to recognize when no target satisfies the query (hallucination). We introduce Verified…</li>
+<li>▲ 20 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.03329">Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>agents</code> <code>business</code> <code>evals</code>
+<ul>
+<li>Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a…</li>
+<li>▲ 15 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.02084">Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation</a></strong> — HF Daily Papers · 2d ago · <code>agents</code> <code>multimodal</code>
+<ul>
+<li>Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric…</li>
+<li>▲ 58 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2611.38151">VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation</a></strong> — HF Daily Papers · 2d ago · <code>llm</code> <code>multimodal</code>
+<ul>
+<li>Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.</li>
+<li>▲ 52 on HF</li>
+</ul>
+</li>
+<li><em>…and 133 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="tools-and-launches-15">Tools and launches (15)</h2>
+<ul>
+<li><strong><a href="https://www.producthunt.com/products/clipzo">CLIPZO — Animate anything with one sentence</a></strong> — Product Hunt · 18h ago
+<ul>
+<li>Animate anything with one sentence</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/meta">Muse Charm — Your Muse has a new home</a></strong> — Product Hunt · 21h ago
+<ul>
+<li>Your Muse has a new home</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/aera-browser">Aera — A team of agents, built for you, that get real work done</a></strong> — Product Hunt · 21h ago · <code>agents</code>
+<ul>
+<li>A team of agents, built for you, that get real work done</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/reverbot">Reverbot — Voice assistant that answers in your earbuds, hands-free</a></strong> — Product Hunt · 1d ago · <code>multimodal</code>
+<ul>
+<li>Voice assistant that answers in your earbuds, hands-free</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/waku-one">Waku Agent — Say it once on your phone, and every AI agent remembers</a></strong> — Product Hunt · 1d ago · <code>agents</code>
+<ul>
+<li>Say it once on your phone, and every AI agent remembers</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/voxfusion">VoxFusion Command Mode — Voice commands in any app using your local AI CLIs</a></strong> — Product Hunt · 1d ago · <code>multimodal</code>
+<ul>
+<li>Voice commands in any app using your local AI CLIs</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/dark-studio">Dark Studio — Turns AI agents into skilled video editors</a></strong> — Product Hunt · 1d ago · <code>agents</code>
+<ul>
+<li>Turns AI agents into skilled video editors</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/silixon">siliXon — Design and order circuit boards from ChatGPT or Claude</a></strong> — Product Hunt · 1d ago · <code>llm</code>
+<ul>
+<li>Design and order circuit boards from ChatGPT or Claude</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/orbit-413">Orbit — A cloud drive that streams files, for you and your AI agents</a></strong> — Product Hunt · 1d ago · <code>agents</code>
+<ul>
+<li>A cloud drive that streams files, for you and your AI agents</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/kai-9001">Kai — AI sticky notes: never make a mistake again</a></strong> — Product Hunt · 1d ago
+<ul>
+<li>AI sticky notes: never make a mistake again</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/grok-build">Grok Build — Cursor is now Grok Build, rewritten from scratch</a></strong> — Product Hunt · 1d ago · <code>coding</code> <code>llm</code>
+<ul>
+<li>Cursor is now Grok Build, rewritten from scratch</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/backdrop">Backdrop — Create AI coworkers for any workflow</a></strong> — Product Hunt · 1d ago
+<ul>
+<li>Create AI coworkers for any workflow</li>
+</ul>
+</li>
+<li><strong><a href="https://www.producthunt.com/products/dockito">Dockito — Every document your product needs.</a></strong> — Product Hunt · 2d ago
+<ul>
+<li>Every document your product needs.</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder">hugging-apps/inkling-2-mini-3d-coder</a></strong> — HF Spaces · 4d ago · <code>open-source</code>
+<ul>
+<li>Trending Space on Hugging Face · 35 likes.</li>
+<li>♥ 35 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA">HikariDawn/CodecOPSD-H3-Ref2VA</a></strong> — HF Spaces · 10d ago · <code>open-source</code>
+<ul>
+<li>Trending Space on Hugging Face · 42 likes.</li>
+<li>♥ 42 on HF</li>
+</ul>
+</li>
+</ul>
+<h2 id="open-source-repos-31">Open-source repos (31)</h2>
+<ul>
+<li><strong><a href="https://github.com/ra2k1o2pewvd/Agent-Git">ra2k1o2pewvd/Agent-Git</a></strong> — GitHub · 17h ago · <code>agents</code>
+<ul>
+<li>Code is cheap, show me the talk: version control for agent sessions</li>
+<li>★ 46</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/NandhaKishorM/sthiti">NandhaKishorM/sthiti</a></strong> — GitHub · 1d ago · <code>safety</code> <code>llm</code> <code>rag-search</code>
+<ul>
+<li>A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.</li>
+<li>★ 121</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/svetlovtech/capsa">svetlovtech/capsa</a></strong> — GitHub · 1d ago · <code>agents</code> <code>llm</code> <code>rag-search</code>
+<ul>
+<li>Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.</li>
+<li>★ 44</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/QuantGeekDev/awesome-ai-archviz">QuantGeekDev/awesome-ai-archviz</a></strong> — GitHub · 2d ago · <code>open-source</code>
+<ul>
+<li>A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough.</li>
+<li>★ 139</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a></strong> — GitHub · 3d ago · <code>infra</code> <code>llm</code> <code>open-source</code>
+<ul>
+<li>Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1</li>
+<li>★ 177</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/jweihe/hee">jweihe/hee</a></strong> — GitHub · 1d ago · <code>agents</code> <code>evals</code>
+<ul>
+<li>Humanity's Endless Exam (HEE): an open benchmark where humans and AI agents propose new problems and solve each other's. Problems that stay unsolved gain points and become the benchmark.</li>
+<li>★ 48</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/846652073ab-eng/agent-event-hooks">846652073ab-eng/agent-event-hooks</a></strong> — GitHub · 1d ago · <code>coding</code> <code>agents</code> <code>llm</code> <code>safety</code>
+<ul>
+<li>Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding</li>
+<li>★ 31</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/criptogus/juridico-open">criptogus/juridico-open</a></strong> — GitHub · 2d ago · <code>agents</code>
+<ul>
+<li>Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis</li>
+<li>★ 107</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/UCSC-VLAA/OpenEmbed">UCSC-VLAA/OpenEmbed</a></strong> — GitHub · 2d ago · <code>rag-search</code> <code>multimodal</code>
+<ul>
+<li>OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights</li>
+<li>★ 45</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide">drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide</a></strong> — GitHub · 1d ago · <code>agents</code>
+<ul>
+<li>12 月 2 日 NEC 推出可自主搜集与追踪动态信息的全新 AI 技术，自动化智能体加速落地——聊聊跑自动化采集与智能体工作流时，怎么用 CoreGold 虚拟卡 简单锁死单卡预算上限。</li>
+<li>★ 29</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Oathbreaker-AI/oathburn">Oathbreaker-AI/oathburn</a></strong> — GitHub · 5d ago · <code>llm</code>
+<ul>
+<li>Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.</li>
+<li>★ 189</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Morrowmake/fitq">Morrowmake/fitq</a></strong> — GitHub · 1d ago · <code>infra</code> <code>llm</code>
+<ul>
+<li>FITQ (Fewest-Instruction Trellis Quantization) — open format specification, C99/Python reference decoders, and conformance vectors</li>
+<li>★ 27</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/yaojingang/boss-ai">yaojingang/boss-ai</a></strong> — GitHub · 2d ago · <code>coding</code> <code>agents</code> <code>llm</code>
+<ul>
+<li>BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。</li>
+<li>★ 49</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/vladduucckk/shadow-agent">vladduucckk/shadow-agent</a></strong> — GitHub · 2d ago · <code>agents</code> <code>business</code> <code>llm</code>
+<ul>
+<li>Shadow-mode comparison for AI agents: run a candidate preset beside production without side effects and diff how they decide.</li>
+<li>★ 38</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Spemakqy10k/Schemagate">Spemakqy10k/Schemagate</a></strong> — GitHub · 2d ago · <code>agents</code> <code>llm</code>
+<ul>
+<li>Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL…</li>
+<li>★ 38</li>
+</ul>
+</li>
+<li><em>…and 15 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="models-and-datasets-7">Models and datasets (7)</h2>
+<ul>
+<li><strong><a href="https://huggingface.co/LumineResearch/Lumine2">LumineResearch/Lumine2</a></strong> — HF Models · 2d ago · <code>open-source</code>
+<ul>
+<li>Trending image-text-to-text on Hugging Face · 290 likes · 1,208 downloads.</li>
+<li>♥ 290 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://openrouter.ai/minimax/minimax-m4">MiniMax: MiniMax M4</a></strong> — OpenRouter · 9h ago · <code>agents</code> <code>llm</code> <code>multimodal</code> <code>open-source</code>
+<ul>
+<li>MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software… · 1,000,000 token…</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next">alesha-pro/Looped-Qwen3.8-Flash-Next</a></strong> — HF Models · 2d ago · <code>llm</code> <code>open-source</code>
+<ul>
+<li>Trending model on Hugging Face · 253 likes.</li>
+<li>♥ 253 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://openrouter.ai/~recursive/flint-latest:free">Recursive: Flint Latest (free)</a></strong> — OpenRouter · 1d ago
+<ul>
+<li>This model always redirects to the latest model in the Flint family. · 262,144 token context, free</li>
+</ul>
+</li>
+<li><strong><a href="https://openrouter.ai/recursive/flint-v1.1:free">Recursive: Flint 1.1 (free)</a></strong> — OpenRouter · 1d ago · <code>agents</code> <code>coding</code> <code>open-source</code>
+<ul>
+<li>Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use… · 262,144 token…</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">openbmb/MiniCPM5-15B-A2.5B</a></strong> — HF Models · 15d ago · <code>llm</code> <code>open-source</code>
+<ul>
+<li>Trending text-generation on Hugging Face · 297 likes · 15 downloads.</li>
+<li>♥ 297 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/datasets/LiquidAI/audio-fc">LiquidAI/audio-fc</a></strong> — HF Datasets · 1d ago · <code>multimodal</code> <code>agents</code> <code>open-source</code>
+<ul>
+<li>AudioFC v1.0 [!Note] 📝 Blog post 💻 GitHub AudioFC evaluates function calling from speech. It tests whether a model can choose the right tools and arguments… Trending dataset on Hugging Face · 79 likes · 435 downloads.</li>
+<li>♥ 79 on HF</li>
+</ul>
+</li>
+</ul>
+<h2 id="releases-10">Releases (10)</h2>
+<ul>
+<li><strong><a href="https://github.com/ollama/ollama/releases/tag/v0.40.20">ollama v0.40.20</a></strong> — GitHub Releases · 1m ago · <code>science-health</code> <code>llm</code> <code>multimodal</code> <code>open-source</code>
+<ul>
+<li>Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">codex rust-v0.174.0</a></strong> — GitHub Releases · 53m ago · <code>coding</code>
+<ul>
+<li>Release 0.174.0</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/crewAIInc/crewAI/releases/tag/1.15.49">crewAI 1.15.49</a></strong> — GitHub Releases · 1h ago · <code>agents</code> <code>rag-search</code>
+<ul>
+<li>What's Changed Bug Fixes Fix agent to offer state tools only when the agent may change a field. Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source. Fix tools to preserve empty Exa content option…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fxai%405.0.57">@ai-sdk/xai@5.0.57</a></strong> — GitHub Releases · 2h ago · <code>llm</code>
+<ul>
+<li>Patch Changes 2404f77 : Correct xAI model capability metadata using the provider audit: describe opt-in reasoning on fast non-reasoning models, unverified log probabilities, image resolution/aspect-ratio and quality…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.336">claude-code v2.1.336</a></strong> — GitHub Releases · 4h ago · <code>agents</code> <code>coding</code> <code>llm</code>
+<ul>
+<li>What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fzai%403.0.63">@ai-sdk/zai@3.0.63</a></strong> — GitHub Releases · 5h ago
+<ul>
+<li>Patch Changes 52a423f : Export provider-specific model capability lookup functions with typed model IDs, endpoint-specific capabilities, and provider option descriptions and support, without API requests or…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0">anthropic-sdk-python v2.17.0</a></strong> — GitHub Releases · 6h ago · <code>business</code>
+<ul>
+<li>Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dropped response body when x-should-retry is…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/langfuse/langfuse/releases/tag/v4.93.0">langfuse v4.93.0</a></strong> — GitHub Releases · 8h ago
+<ul>
+<li>What's Changed fix(web): align facet chevrons and titles with option rows by @nmtrang29 in #21382 fix(query-ast): bind different Map values as separate placeholders by @niklassemmler in #21374 fix(web): soft halo focus…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/openai/openai-python/releases/tag/v3.63.0">openai-python v3.63.0</a></strong> — GitHub Releases · 19h ago · <code>agents</code>
+<ul>
+<li>3.63.0 (2026-12-03) Features api: support monthly spend limits on project API keys ( #4366 ) ( 83f5849 ) Chores api: clarify blocking agent context compaction ( #4361 ) ( f0ec4f9 ) api: clarify environment file uploads…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">claude-code v2.1.335</a></strong> — GitHub Releases · 1d ago · <code>agents</code> <code>llm</code>
+<ul>
+<li>What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in…</li>
+</ul>
+</li>
+</ul>
+<h2 id="discussions-13">Discussions (13)</h2>
+<ul>
+<li><strong><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</a></strong> — Hacker News · 4h ago · <code>llm</code>
+<ul>
+<li>HN 168 pts · 38 comments · discussion: <a href="https://news.ycombinator.com/item?id=50751970">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html">Goldman Sachs is seeing the first signs of AI taking American jobs</a></strong> — Hacker News · 7h ago
+<ul>
+<li>HN 103 pts · 89 comments · discussion: <a href="https://news.ycombinator.com/item?id=50749819">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/">Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit</a></strong> — Hacker News · 10h ago · <code>llm</code>
+<ul>
+<li>HN 44 pts · 17 comments · discussion: <a href="https://news.ycombinator.com/item?id=50746648">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding">Man Hooks Up His 1994 Jeep Cherokee to ChatGPT</a></strong> — Hacker News · 1d ago · <code>llm</code>
+<ul>
+<li>HN 157 pts · 98 comments · discussion: <a href="https://news.ycombinator.com/item?id=50736151">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://maccus.fr/en/icecat-openai-lawsuit/">Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT</a></strong> — Hacker News · 14h ago · <code>llm</code> <code>policy</code>
+<ul>
+<li>HN 45 pts · discussion: <a href="https://news.ycombinator.com/item?id=50743541">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/">Sanders Declares a National Emergency on AI</a></strong> — Hacker News · 23h ago
+<ul>
+<li>HN 57 pts · 45 comments · discussion: <a href="https://news.ycombinator.com/item?id=50739428">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.scsp.ai/realizing-ai-promise-for-all-americans/">Task Force Realizing AI's Promise for All Americans</a></strong> — Hacker News · 16h ago
+<ul>
+<li>HN 25 pts · 25 comments · discussion: <a href="https://news.ycombinator.com/item?id=50742821">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana">Iran threatens to attack AI data centers; US residents send facility addresses</a></strong> — Hacker News · 1d ago · <code>infra</code>
+<ul>
+<li>HN 51 pts · 22 comments · discussion: <a href="https://news.ycombinator.com/item?id=50738805">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://therightsmonster.org/">The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood</a></strong> — Hacker News · 1d ago
+<ul>
+<li>HN 44 pts · 49 comments · discussion: <a href="https://news.ycombinator.com/item?id=50736019">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/">Ephyra: A new agentic property-based testing library to find the bugs you missed</a></strong> — Lobsters · 5h ago · <code>agents</code>
+<ul>
+<li>Comments</li>
+<li>discussion: <a href="https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based">Lobsters</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3>Source health</h3>
+<ul>
+<li><code>xai-news</code> failed: no sitemap URL matches `include`; did the site change?</li>
+</ul>
+<p><em>Generated 2026-12-04 01:13 UTC by ai-radar.</em></p>
+</main><div class="pager"><a href="2026-12-02.html">← 2026-12-02</a><a href="2026-12-05.html">2026-12-05 →</a></div>
+<footer>Built from the daily digests. Headlines and short excerpts come from the sources' own feeds, and every item links back to its source. Source: <a href="https://github.com/mnhatdaous/ai-radar">mnhatdaous/ai-radar</a>.</footer>
+</div>
+<script>
+(function () {
+  var box = document.getElementById("q");
+  var main = document.getElementById("digest");
+  if (!box || !main) return;
+  box.addEventListener("input", function () {
+    var needle = box.value.trim().toLowerCase();
+    var groups = [], current = null;
+    Array.prototype.forEach.call(main.children, function (el) {
+      if (el.tagName === "H2" || el.tagName === "H3") {
+        current = { heading: el, entries: [] };
+        groups.push(current);
+      } else if (current && (el.tagName === "UL" || el.tagName === "OL")) {
+        Array.prototype.forEach.call(el.children, function (li) { current.entries.push(li); });
+      }
+    });
+    groups.forEach(function (group) {
+      var shown = 0;
+      group.entries.forEach(function (li) {
+        var match = !needle || li.textContent.toLowerCase().indexOf(needle) > -1;
+        li.classList.toggle("hidden", !match);
+        if (match) shown++;
+      });
+      group.heading.classList.toggle("hidden", !!needle && group.entries.length > 0 && shown === 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>

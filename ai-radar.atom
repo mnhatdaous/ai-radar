@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>AI Radar</title>
+  <id>urn:ai-radar:feed</id>
+  <updated>2026-12-26T06:12:05Z</updated>
+  <author>
+    <name>ai-radar</name>
+  </author>
+  <entry>
+    <title>ccch1mneyyy/dsh-Go</title>
+    <id>https://github.com/ccch1mneyyy/dsh-go</id>
+    <link href="https://github.com/ccch1mneyyy/dsh-Go" />
+    <updated>2026-12-26T06:12:05Z</updated>
+    <summary type="text">dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</summary>
+    <category term="repo" />
+    <category term="coding" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>future-agi/future-agi</title>
+    <id>https://github.com/future-agi/future-agi</id>
+    <link href="https://github.com/future-agi/future-agi" />
+    <updated>2026-12-26T06:12:05Z</updated>
+    <summary type="text">Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</summary>
+    <category term="repo" />
+    <category term="open-source" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>TencentCloud/Octop</title>
+    <id>https://github.com/tencentcloud/octop</id>
+    <link href="https://github.com/TencentCloud/Octop" />
+    <updated>2026-12-26T06:12:05Z</updated>
+    <summary type="text">A smarter, self-hosted AI assistant — multi-user, multi-agent.</summary>
+    <category term="repo" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>sergebulaev/linkedin-skills</title>
+    <id>https://github.com/sergebulaev/linkedin-skills</id>
+    <link href="https://github.com/sergebulaev/linkedin-skills" />
+    <updated>2026-12-26T06:12:05Z</updated>
+    <summary type="text">Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</summary>
+    <category term="repo" />
+    <category term="coding" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Nvidia Frontier Model Company? Its Best Run Came 63rd</title>
+    <id>https://dev.to/mihai_leanzero/nvidia-frontier-model-company-its-best-run-came-63rd-44lj</id>
+    <link href="https://dev.to/mihai_leanzero/nvidia-frontier-model-company-its-best-run-came-63rd-44lj" />
+    <updated>2026-12-26T05:59:54Z</updated>
+    <summary type="text">In a No Priors podcast that came out on 22 December, Jensen Huang said that "NVIDIA is going to be a frontier AI model company" . Frontier means the very best models there are, the ones OpenAI, Anthropic and Google make. Nvidia makes the chips they run on. Ok so on Christmas morning I went looking for Nvidia on Gauntlet, our own coding board . I had to scroll. And scroll. Its best model there is…</summary>
+    <category term="blog" />
+    <category term="coding" />
+    <category term="infra" />
+    <category term="llm" />
+    <link rel="related" href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda" title="Jensen Huang says Nvidia will now be a frontier AI model company" />
+  </entry>
+  <entry>
+    <title>Quoting Sholto Douglas, Anthropic</title>
+    <id>https://simonwillison.net/2026/Dec/26/sholto-douglas</id>
+    <link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" />
+    <updated>2026-12-26T05:10:47Z</updated>
+    <summary type="text">5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't…</summary>
+    <category term="blog" />
+    <category term="llm" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
+    <id>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</id>
+    <link href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6" />
+    <updated>2026-12-26T01:55:21Z</updated>
+    <summary type="text">Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Evil Attractor States in LLMs</title>
+    <id>https://lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</id>
+    <link href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms" />
+    <updated>2026-12-25T23:17:07Z</updated>
+    <summary type="text">Evil Attractor States in LLMs</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>context-dot-dev/blood-browser</title>
+    <id>https://github.com/context-dot-dev/blood-browser</id>
+    <link href="https://github.com/context-dot-dev/blood-browser" />
+    <updated>2026-12-25T22:36:33Z</updated>
+    <summary type="text">A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file</summary>
+    <category term="repo" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+    <id>https://x.com/_sholtodouglas/status/2136543791209455758</id>
+    <link href="https://twitter.com/_sholtodouglas/status/2136543791209455758" />
+    <updated>2026-12-25T19:58:31Z</updated>
+    <summary type="text">Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</summary>
+    <category term="discussion" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
+    <id>https://news.ycombinator.com/item?id=51053043</id>
+    <link href="https://news.ycombinator.com/item?id=51053043" />
+    <updated>2026-12-25T19:42:37Z</updated>
+    <summary type="text">Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative projects I then implement. But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens. I thought about running a looped agents which improve my knowledge…</summary>
+    <category term="discussion" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Pope Leo's Christmas message: 'Wake-up call' needed on AI</title>
+    <id>https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl</id>
+    <link href="https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl" />
+    <updated>2026-12-25T18:29:40Z</updated>
+    <summary type="text">Pope Leo's Christmas message: 'Wake-up call' needed on AI</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>How Google builds a data center supply chain AI platform with ADK and MCP</title>
+    <id>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp</id>
+    <link href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/" />
+    <updated>2026-12-25T17:35:19Z</updated>
+    <summary type="text">How Google builds a data center supply chain AI platform with ADK and MCP</summary>
+    <category term="discussion" />
+    <category term="agents" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>I think I suffer from what I'd call AGI nihilism</title>
+    <id>https://x.com/nicbstme/status/2135928039590805633</id>
+    <link href="https://twitter.com/nicbstme/status/2135928039590805633" />
+    <updated>2026-12-25T16:47:52Z</updated>
+    <summary type="text">I think I suffer from what I'd call AGI nihilism</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>AI Is an Anti-Tool</title>
+    <id>https://jairajdevadiga.com/ai-is-an-anti-tool</id>
+    <link href="https://jairajdevadiga.com/ai-is-an-anti-tool/" />
+    <updated>2026-12-25T16:21:01Z</updated>
+    <summary type="text">AI Is an Anti-Tool</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Show HN: "Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel</title>
+    <id>https://github.com/cr0sh/leo-public</id>
+    <link href="https://github.com/cr0sh/leo-public" />
+    <updated>2026-12-25T16:15:17Z</updated>
+    <summary type="text">Show HN: "Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE</title>
+    <id>https://szymkowiak.fr/blog/synthwave-c64-threejs_en</id>
+    <link href="https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/" />
+    <updated>2026-12-25T16:13:28Z</updated>
+    <summary type="text">Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores</title>
+    <id>https://x.com/MistralAI/status/2136113685974421903</id>
+    <link href="https://twitter.com/MistralAI/status/2136113685974421903" />
+    <updated>2026-12-25T15:36:31Z</updated>
+    <summary type="text">Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores</summary>
+    <category term="discussion" />
+    <category term="evals" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+    <id>https://news.ycombinator.com/item?id=51050528</id>
+    <link href="https://news.ycombinator.com/item?id=51050528" />
+    <updated>2026-12-25T15:34:21Z</updated>
+    <summary type="text">Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve…</summary>
+    <category term="discussion" />
+    <category term="llm" />
+    <category term="policy" />
+  </entry>
+  <entry>
+    <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
+    <id>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</id>
+    <link href="https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a" />
+    <updated>2026-12-25T14:59:14Z</updated>
+    <summary type="text">Comments</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation</title>
+    <id>https://reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23</id>
+    <link href="https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/" />
+    <updated>2026-12-25T14:17:42Z</updated>
+    <summary type="text">US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>f/prompts.chat</title>
+    <id>https://github.com/f/prompts.chat</id>
+    <link href="https://github.com/f/prompts.chat" />
+    <updated>2026-12-25T06:25:09Z</updated>
+    <summary type="text">f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</summary>
+    <category term="repo" />
+    <category term="llm" />
+    <category term="open-source" />
+    <category term="policy" />
+  </entry>
+  <entry>
+    <title>Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</title>
+    <id>https://arxiv.org/abs/2612.31967</id>
+    <link href="https://arxiv.org/abs/2612.31967" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</title>
+    <id>https://arxiv.org/abs/2612.32186</id>
+    <link href="https://arxiv.org/abs/2612.32186" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary…</summary>
+    <category term="paper" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate</title>
+    <id>https://arxiv.org/abs/2612.39353</id>
+    <link href="https://arxiv.org/abs/2612.39353" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar…</summary>
+    <category term="paper" />
+  </entry>
+  <entry>
+    <title>Omni-Agent: Harnessing Agents for Any Modality</title>
+    <id>https://arxiv.org/abs/2612.35524</id>
+    <link href="https://arxiv.org/abs/2612.35524" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="coding" />
+    <category term="multimodal" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</title>
+    <id>https://arxiv.org/abs/2612.38897</id>
+    <link href="https://arxiv.org/abs/2612.38897" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.</summary>
+    <category term="paper" />
+    <category term="evals" />
+    <category term="infra" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>MoRA-World: A World Robots Can Practice In</title>
+    <id>https://arxiv.org/abs/2612.40964</id>
+    <link href="https://arxiv.org/abs/2612.40964" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations.</summary>
+    <category term="paper" />
+    <category term="business" />
+    <category term="multimodal" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space</title>
+    <id>https://arxiv.org/abs/2612.39846</id>
+    <link href="https://arxiv.org/abs/2612.39846" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">A benchmark evaluates vision-language models' ability to reconstruct real-world scenes as executable 3D programs in metric space, showing that depth-assisted reconstruction improves geometric accuracy and downstream robotic task transfer.</summary>
+    <category term="paper" />
+    <category term="coding" />
+    <category term="evals" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</title>
+    <id>https://arxiv.org/abs/2612.40502</id>
+    <link href="https://arxiv.org/abs/2612.40502" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never…</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>Adaptive Gradient Descent Breaks the Silver Rate</title>
+    <id>https://arxiv.org/abs/2612.38130</id>
+    <link href="https://arxiv.org/abs/2612.38130" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate…</summary>
+    <category term="paper" />
+  </entry>
+  <entry>
+    <title>From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</title>
+    <id>https://arxiv.org/abs/2612.39800</id>
+    <link href="https://arxiv.org/abs/2612.39800" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">A bottom-up autoregressive model jointly generates geometry, articulation, and physical attributes for simulation-ready articulated 3D assets, with co-training on part-aware and simulation data, achieving state-of-the-art fidelity and enabling sim-to-real robot learning.</summary>
+    <category term="paper" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding</title>
+    <id>https://arxiv.org/abs/2612.32047</id>
+    <link href="https://arxiv.org/abs/2612.32047" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
+    <id>https://arxiv.org/abs/2612.40097</id>
+    <link href="https://arxiv.org/abs/2612.40097" />
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary type="text">LLM agents that pass work through natural-language handoffs can filter noise but also discard critical context, causing unwarranted shifts in claim status and reversals of decisions, with presentation and highlighting affecting subsequent action.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]</title>
+    <id>https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</id>
+    <link href="https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf" />
+    <updated>2026-12-24T22:16:21Z</updated>
+    <summary type="text">Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
+    <id>https://github.com/openai/codex/issues/70477</id>
+    <link href="https://github.com/openai/codex/issues/70477" />
+    <updated>2026-12-24T20:02:13Z</updated>
+    <summary type="text">OpenAI Codex now refuses to compose original music via MIDI, notation, and code</summary>
+    <category term="discussion" />
+    <category term="coding" />
+    <link rel="related" href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a" title="OpenAI has banned composing music in Codex" />
+    <link rel="related" href="https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/" title="OpenAI just banned Codex from composing music through code" />
+  </entry>
+  <entry>
+    <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+    <id>https://arxiv.org/abs/2612.41454</id>
+    <link href="https://arxiv.org/abs/2612.41454" />
+    <updated>2026-12-24T18:59:52Z</updated>
+    <summary type="text">Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained…</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+    <id>https://arxiv.org/abs/2612.41450</id>
+    <link href="https://arxiv.org/abs/2612.41450" />
+    <updated>2026-12-24T18:59:37Z</updated>
+    <summary type="text">A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>PixRenderer: VAE-Free Streaming Generative Reference Rendering</title>
+    <id>https://arxiv.org/abs/2612.41443</id>
+    <link href="https://arxiv.org/abs/2612.41443" />
+    <updated>2026-12-24T18:59:08Z</updated>
+    <summary type="text">PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.</summary>
+    <category term="paper" />
+  </entry>
+  <entry>
+    <title>Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</title>
+    <id>https://arxiv.org/abs/2612.41441</id>
+    <link href="https://arxiv.org/abs/2612.41441" />
+    <updated>2026-12-24T18:58:34Z</updated>
+    <summary type="text">Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data…</summary>
+    <category term="paper" />
+    <category term="business" />
+  </entry>
+  <entry>
+    <title>RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
+    <id>https://arxiv.org/abs/2612.41368</id>
+    <link href="https://arxiv.org/abs/2612.41368" />
+    <updated>2026-12-24T18:21:59Z</updated>
+    <summary type="text">Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</title>
+    <id>https://arxiv.org/abs/2612.41291</id>
+    <link href="https://arxiv.org/abs/2612.41291" />
+    <updated>2026-12-24T17:24:14Z</updated>
+    <summary type="text">Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="coding" />
+    <category term="evals" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?</title>
+    <id>https://news.ycombinator.com/item?id=51039208</id>
+    <link href="https://news.ycombinator.com/item?id=51039208" />
+    <updated>2026-12-24T15:58:39Z</updated>
+    <summary type="text">Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0%…</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Nesterov Policy Optimization</title>
+    <id>https://arxiv.org/abs/2612.41057</id>
+    <link href="https://arxiv.org/abs/2612.41057" />
+    <updated>2026-12-24T14:32:00Z</updated>
+    <summary type="text">Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>Parallelizing Flows for One-Pass Action Generation</title>
+    <id>https://arxiv.org/abs/2612.37079</id>
+    <link href="https://arxiv.org/abs/2612.37079" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the…</summary>
+    <category term="paper" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning</title>
+    <id>https://arxiv.org/abs/2612.32044</id>
+    <link href="https://arxiv.org/abs/2612.32044" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="multimodal" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</title>
+    <id>https://arxiv.org/abs/2612.36232</id>
+    <link href="https://arxiv.org/abs/2612.36232" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.</summary>
+    <category term="paper" />
+    <category term="infra" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works</title>
+    <id>https://arxiv.org/abs/2612.34004</id>
+    <link href="https://arxiv.org/abs/2612.34004" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and…</summary>
+    <category term="paper" />
+    <category term="business" />
+    <category term="evals" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation</title>
+    <id>https://arxiv.org/abs/2612.34691</id>
+    <link href="https://arxiv.org/abs/2612.34691" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="coding" />
+    <category term="llm" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation</title>
+    <id>https://arxiv.org/abs/2612.37032</id>
+    <link href="https://arxiv.org/abs/2612.37032" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.</summary>
+    <category term="paper" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model</title>
+    <id>https://arxiv.org/abs/2612.38306</id>
+    <link href="https://arxiv.org/abs/2612.38306" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>See2Work: Benchmarking Working Agents in Realistic Visual Workspaces</title>
+    <id>https://arxiv.org/abs/2612.39200</id>
+    <link href="https://arxiv.org/abs/2612.39200" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training</title>
+    <id>https://arxiv.org/abs/2612.38888</id>
+    <link href="https://arxiv.org/abs/2612.38888" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or…</summary>
+    <category term="paper" />
+    <category term="business" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS</title>
+    <id>https://arxiv.org/abs/2612.38455</id>
+    <link href="https://arxiv.org/abs/2612.38455" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense…</summary>
+    <category term="paper" />
+    <category term="llm" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Imagining: Text-Only Training for Streaming Omni-Modal Interaction</title>
+    <id>https://arxiv.org/abs/2612.38500</id>
+    <link href="https://arxiv.org/abs/2612.38500" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>JevBot: Embodied Decision Models as Efficient Robot-Use Agents</title>
+    <id>https://arxiv.org/abs/2612.38446</id>
+    <link href="https://arxiv.org/abs/2612.38446" />
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary type="text">A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.</summary>
+    <category term="paper" />
+    <category term="robotics" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>zeeekh35k/deepseek-pojia</title>
+    <id>https://github.com/zeeekh35k/deepseek-pojia</id>
+    <link href="https://github.com/zeeekh35k/deepseek-pojia" />
+    <updated>2026-12-23T22:15:33Z</updated>
+    <summary type="text">deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。</summary>
+    <category term="repo" />
+    <category term="llm" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Anthropic's "shadow company" of AI agents shows just how weird the future of work could get</title>
+    <id>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get</id>
+    <link href="https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/" />
+    <updated>2026-12-23T20:23:10Z</updated>
+    <summary type="text">No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own "shadow company."…</summary>
+    <category term="news" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
+    <id>https://news.ycombinator.com/item?id=51027707</id>
+    <link href="https://news.ycombinator.com/item?id=51027707" />
+    <updated>2026-12-23T19:26:21Z</updated>
+    <summary type="text">Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR "encryption" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat…</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
+    <id>https://arxiv.org/abs/2612.39766</id>
+    <link href="https://arxiv.org/abs/2612.39766" />
+    <updated>2026-12-23T18:59:41Z</updated>
+    <summary type="text">Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</title>
+    <id>https://arxiv.org/abs/2612.39625</id>
+    <link href="https://arxiv.org/abs/2612.39625" />
+    <updated>2026-12-23T17:59:36Z</updated>
+    <summary type="text">As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents…</summary>
+    <category term="paper" />
+    <category term="safety" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Polyphase Looped Language Models</title>
+    <id>https://arxiv.org/abs/2612.39608</id>
+    <link href="https://arxiv.org/abs/2612.39608" />
+    <updated>2026-12-23T17:50:21Z</updated>
+    <summary type="text">Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance over Parcae while training stably and generating faster.</summary>
+    <category term="paper" />
+    <category term="evals" />
+    <category term="llm" />
+    <category term="infra" />
+  </entry>
+  <entry>
+    <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+    <id>https://adriankrebs.ch/hn-lab-sentiment</id>
+    <link href="https://www.adriankrebs.ch/hn-lab-sentiment/" />
+    <updated>2026-12-23T17:46:50Z</updated>
+    <summary type="text">Show HN: Tracking HN sentiment on AI labs and their models</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>WorldVerse: Any Views To Compose, One World To Traverse</title>
+    <id>https://arxiv.org/abs/2612.39578</id>
+    <link href="https://arxiv.org/abs/2612.39578" />
+    <updated>2026-12-23T17:32:44Z</updated>
+    <summary type="text">Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce…</summary>
+    <category term="paper" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Tell HN: Anthropic doesn't need you forever</title>
+    <id>https://news.ycombinator.com/item?id=51025030</id>
+    <link href="https://news.ycombinator.com/item?id=51025030" />
+    <updated>2026-12-23T16:13:27Z</updated>
+    <summary type="text">Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to "de-claude", forsaking their subscription and turning to competitors in hopes of making Anthropic feel the heat. There's one important aspect of this dynamic that I think people need to understand…</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+    <id>https://github.com/erfanzar/inferrex</id>
+    <link href="https://github.com/erfanzar/inferrex" />
+    <updated>2026-12-23T13:43:24Z</updated>
+    <summary type="text">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+    <id>https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</id>
+    <link href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html" />
+    <updated>2026-12-23T13:19:20Z</updated>
+    <summary type="text">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</summary>
+    <category term="discussion" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?</title>
+    <id>https://news.ycombinator.com/item?id=51020354</id>
+    <link href="https://news.ycombinator.com/item?id=51020354" />
+    <updated>2026-12-23T08:57:45Z</updated>
+    <summary type="text">I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything…</summary>
+    <category term="discussion" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash</title>
+    <id>https://unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash</id>
+    <link href="https://www.unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/" />
+    <updated>2026-12-23T01:02:05Z</updated>
+    <summary type="text">Anthropic has published a repository of working cryptography notes, pairing Claude’s review of a proposed Bitcoin output type with prototype-based experiments on post-quantum ledgers modeled on Zcash. Released on December 22, 2026, the material is research rather than a deployable upgrade: it examines whether proposed backups preserve access to coins and whether hash- and lattice-based components…</summary>
+    <category term="news" />
+    <category term="llm" />
+    <link rel="related" href="https://github.com/anthropics/crypto-notes" title="Anthropic's Crypto-Notes" />
+  </entry>
+  <entry>
+    <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]</title>
+    <id>https://alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and</id>
+    <link href="https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and" />
+    <updated>2026-12-23T00:45:09Z</updated>
+    <summary type="text">Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our…</summary>
+    <category term="blog" />
+    <category term="agents" />
+    <link rel="related" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" title="Independent Assessment of Anthropic’s Agent Control and Monitoring Systems" />
+  </entry>
+  <entry>
+    <title>MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</title>
+    <id>https://arxiv.org/abs/2612.35593</id>
+    <link href="https://arxiv.org/abs/2612.35593" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="multimodal" />
+    <category term="open-source" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots</title>
+    <id>https://arxiv.org/abs/2612.35514</id>
+    <link href="https://arxiv.org/abs/2612.35514" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="robotics" />
+    <category term="coding" />
+  </entry>
+  <entry>
+    <title>AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles</title>
+    <id>https://arxiv.org/abs/2612.30173</id>
+    <link href="https://arxiv.org/abs/2612.30173" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout</title>
+    <id>https://arxiv.org/abs/2612.35410</id>
+    <link href="https://arxiv.org/abs/2612.35410" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>RwR: Reconstructing High-Resolution Features without Reconstruction Loss</title>
+    <id>https://arxiv.org/abs/2612.36271</id>
+    <link href="https://arxiv.org/abs/2612.36271" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">Directly supervising predicted upsampling kernels with oracle kernels derived from high-resolution–low-resolution feature affinity produces transferable universal feature upsamplers that prioritize semantic coherence over low-level shortcuts.</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</title>
+    <id>https://arxiv.org/abs/2612.35523</id>
+    <link href="https://arxiv.org/abs/2612.35523" />
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary type="text">Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we…</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+    <category term="research" />
+  </entry>
+  <entry>
+    <title>Ask HN: Are you going to stop using Claude at work?</title>
+    <id>https://news.ycombinator.com/item?id=51010756</id>
+    <link href="https://news.ycombinator.com/item?id=51010756" />
+    <updated>2026-12-22T18:13:58Z</updated>
+    <summary type="text">It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too?</summary>
+    <category term="discussion" />
+    <category term="business" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
+    <id>https://arxiv.org/abs/2612.37536</id>
+    <link href="https://arxiv.org/abs/2612.37536" />
+    <updated>2026-12-22T17:26:59Z</updated>
+    <summary type="text">MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>Claude Opus 5.6 requires data retention by default</title>
+    <id>https://claude.com/changelog/claude-opus-5-6-data-retention</id>
+    <link href="https://claude.com/changelog/claude-opus-5-6-data-retention" />
+    <updated>2026-12-22T17:21:32Z</updated>
+    <summary type="text">Claude Opus 5.6 requires data retention by default</summary>
+    <category term="discussion" />
+    <category term="llm" />
+    <link rel="related" href="https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models" title="Anthropic makes data retention mandatory on all Claude plans" />
+  </entry>
+  <entry>
+    <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
+    <id>https://mistral.ai/news/mistral-discovery</id>
+    <link href="https://mistral.ai/news/mistral-discovery/" />
+    <updated>2026-12-22T12:00:42Z</updated>
+    <summary type="text">Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.</summary>
+    <category term="blog" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>An update on OpenAI’s approach to safety cases</title>
+    <id>https://openai.com/index/openai-safety-cases-update</id>
+    <link href="https://openai.com/index/openai-safety-cases-update" />
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary type="text">OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</summary>
+    <category term="blog" />
+    <category term="safety" />
+    <link rel="related" href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" title="Unexpected goal drift during use of an internal model outside its approved safety case" />
+    <link rel="related" href="https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/" title="OpenAI Requires Safety Cases for All Research Jobs Using Inference" />
+  </entry>
+  <entry>
+    <title>US hospitals are pushing AI. Nurses say it makes everything worse</title>
+    <id>https://theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</id>
+    <link href="https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns" />
+    <updated>2026-12-22T11:00:03Z</updated>
+    <summary type="text">Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a row. Continue reading...</summary>
+    <category term="news" />
+    <category term="policy" />
+    <category term="science-health" />
+  </entry>
+  <entry>
+    <title>Ask HN: Any way we could have an additional, non-AI frontpage?</title>
+    <id>https://news.ycombinator.com/item?id=51004044</id>
+    <link href="https://news.ycombinator.com/item?id=51004044" />
+    <updated>2026-12-22T09:36:14Z</updated>
+    <summary type="text">Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>I'm canceling my Anthropic Max subscription</title>
+    <id>https://news.ycombinator.com/item?id=51002983</id>
+    <link href="https://news.ycombinator.com/item?id=51002983" />
+    <updated>2026-12-22T07:34:38Z</updated>
+    <summary type="text">In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</summary>
+    <category term="discussion" />
+    <category term="business" />
+    <category term="science-health" />
+  </entry>
+  <entry>
+    <title>Ask HN: Where did you move to from Claude Code</title>
+    <id>https://news.ycombinator.com/item?id=51002896</id>
+    <link href="https://news.ycombinator.com/item?id=51002896" />
+    <updated>2026-12-22T07:21:28Z</updated>
+    <summary type="text">For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!</summary>
+    <category term="discussion" />
+    <category term="coding" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Self-Managing Agent Teams Achieve Collective Intelligence</title>
+    <id>https://arxiv.org/abs/2612.34628</id>
+    <link href="https://arxiv.org/abs/2612.34628" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary type="text">Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+  </entry>
+  <entry>
+    <title>CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery</title>
+    <id>https://arxiv.org/abs/2612.18102</id>
+    <link href="https://arxiv.org/abs/2612.18102" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary type="text">A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="evals" />
+    <category term="llm" />
+    <category term="open-source" />
+  </entry>
+  <entry>
+    <title>Ichnia: From General to Medical Deep Research</title>
+    <id>https://arxiv.org/abs/2612.34550</id>
+    <link href="https://arxiv.org/abs/2612.34550" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary type="text">Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="science-health" />
+  </entry>
+  <entry>
+    <title>LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans</title>
+    <id>https://arxiv.org/abs/2612.34577</id>
+    <link href="https://arxiv.org/abs/2612.34577" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary type="text">We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to…</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="coding" />
+  </entry>
+  <entry>
+    <title>Keep Moving, Robot</title>
+    <id>https://arxiv.org/abs/2612.35234</id>
+    <link href="https://arxiv.org/abs/2612.35234" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary type="text">AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.</summary>
+    <category term="paper" />
+    <category term="agents" />
+    <category term="llm" />
+    <category term="multimodal" />
+    <category term="robotics" />
+  </entry>
+  <entry>
+    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+    <id>https://simonwillison.net/2026/Dec/21/claude-5-6</id>
+    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/" />
+    <updated>2026-12-21T23:47:39Z</updated>
+    <summary type="text">Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent…</summary>
+    <category term="blog" />
+    <category term="llm" />
+    <link rel="related" href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf" title="Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]" />
+    <link rel="related" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" title="Introducing Claude Opus 5.6 and Claude Sonnet 5.6" />
+    <link rel="related" href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/" title="[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy" />
+    <link rel="related" href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/" title="How to prompt Claude Opus 5.6 according to Anthropic's new guide" />
+    <link rel="related" href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/" title="Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning" />
+    <link rel="related" href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/" title="Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS" />
+    <link rel="related" href="https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway" title="Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway" />
+    <link rel="related" href="https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/" title="Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks" />
+    <link rel="related" href="https://dev.to/aihubmix/claude-sonnet-56-vs-55-which-model-should-you-choose-1j1i" title="Claude Sonnet 5.6 vs 5.5: Which Model Should You Choose?" />
+  </entry>
+  <entry>
+    <title>Introducing OpenAI Voyager</title>
+    <id>https://openai.com/index/voyager</id>
+    <link href="https://openai.com/index/voyager" />
+    <updated>2026-12-21T13:58:01Z</updated>
+    <summary type="text">OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
+    <category term="blog" />
+    <category term="research" />
+    <link rel="related" href="https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html" title="OpenAI launches Voyager, bringing advanced models and capabilities to select companies" />
+  </entry>
+  <entry>
+    <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+    <id>https://openai.com/index/introducing-gpt-6-2-cyber</id>
+    <link href="https://openai.com/index/introducing-gpt-6-2-cyber" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="text">Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</summary>
+    <category term="blog" />
+    <category term="llm" />
+    <link rel="related" href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/" title="&quot;Vibe hacking&quot; let GPT-6.2 Cyber crack a router's firmware with almost no human help" />
+    <link rel="related" href="https://tldr.tech/ai/2026-12-22" title="Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐" />
+    <link rel="related" href="https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/" title="OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus" />
+    <link rel="related" href="https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/" title="OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams" />
+  </entry>
+  <entry>
+    <title>Demystifying Thinking With Images</title>
+    <id>https://arxiv.org/abs/2612.12272</id>
+    <link href="https://arxiv.org/abs/2612.12272" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="text">Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents</title>
+    <id>https://arxiv.org/abs/2612.10994</id>
+    <link href="https://arxiv.org/abs/2612.10994" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="text">A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.</summary>
+    <category term="paper" />
+    <category term="agents" />
+  </entry>
+  <entry>
+    <title>Can Video Generation Models Really Learn to Reason?</title>
+    <id>https://arxiv.org/abs/2612.19990</id>
+    <link href="https://arxiv.org/abs/2612.19990" />
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary type="text">Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.</summary>
+    <category term="paper" />
+    <category term="multimodal" />
+  </entry>
+  <entry>
+    <title>Anthropic to block Claude from being used to pretrain new AI models</title>
+    <id>https://cnbc.com/2026/12/20/anthropic-ai-claude.html</id>
+    <link href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html" />
+    <updated>2026-12-20T19:30:58Z</updated>
+    <summary type="text">Anthropic has also been closely associated with the AI safety movement since its founding.</summary>
+    <category term="news" />
+    <category term="llm" />
+    <category term="safety" />
+  </entry>
+  <entry>
+    <title>Block Anthropic traffic from your websites</title>
+    <id>https://github.com/lexuge/robotic</id>
+    <link href="https://github.com/LEXUGE/robotic" />
+    <updated>2026-12-20T12:37:23Z</updated>
+    <summary type="text">Block Anthropic traffic from your websites</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
+    <id>https://x.com/mark_k/status/2134189805395120497</id>
+    <link href="https://twitter.com/mark_k/status/2134189805395120497" />
+    <updated>2026-12-19T14:06:24Z</updated>
+    <summary type="text">See also https://twitter.com/ylecun/status/2134295429923676256</summary>
+    <category term="discussion" />
+  </entry>
+  <entry>
+    <title>Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race</title>
+    <id>https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race</id>
+    <link href="https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/" />
+    <updated>2026-12-19T12:31:48Z</updated>
+    <summary type="text">Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent…</summary>
+    <category term="news" />
+    <category term="llm" />
+    <category term="research" />
+    <category term="safety" />
+    <link rel="related" href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety" title="Former employees say OpenAI and Anthropic prioritized winning over safety" />
+  </entry>
+</feed>

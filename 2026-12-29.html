@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar · 2026-12-29</title>
+<meta name="description" content="A daily digest of AI news, research, tools, models and repos.">
+<link rel="alternate" type="application/atom+xml" title="AI Radar" href="ai-radar.atom">
+<style>
+:root { color-scheme: light dark; --bg: #fff; --fg: #1b1b1f; --muted: #5f6368;
+  --line: #e4e4e7; --chip: #f1f3f4; --accent: #0b57d0; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --fg: #e6e6e6; --muted: #9aa0a6; --line: #2c2c2e; --chip: #26282b;
+    --accent: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 1rem 4rem; }
+header.top { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline;
+  justify-content: space-between; padding: 1.2rem 0 .7rem; border-bottom: 1px solid var(--line); }
+header.top .brand { font-weight: 700; font-size: 1.1rem; color: var(--fg); }
+header.top nav { display: flex; gap: 1rem; font-size: .92rem; }
+h1 { font-size: 1.5rem; margin: 1.2rem 0 .4rem; }
+h2 { font-size: 1.15rem; margin: 2.2rem 0 .4rem; padding-bottom: .3rem;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+h3 { font-size: 1rem; margin: 1.6rem 0 .3rem; }
+blockquote { margin: .5rem 0 1rem; padding: .6rem .9rem; background: var(--chip);
+  border-radius: 8px; color: var(--muted); font-size: .92rem; }
+blockquote p { margin: 0; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: .7rem 0; }
+li > ul { list-style: none; padding-left: 0; margin: .15rem 0 0; color: var(--muted);
+  font-size: .9rem; }
+li > ul > li { margin: .1rem 0; }
+code { font: inherit; font-size: .76rem; background: var(--chip); padding: .05rem .45rem;
+  border-radius: 999px; color: var(--muted); }
+.jump { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .9rem 0; font-size: .9rem; }
+.tools { margin: 1rem 0 .2rem; }
+input[type=search] { width: 100%; padding: .55rem .8rem; font: inherit; color: var(--fg);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
+.pager { display: flex; justify-content: space-between; margin: 1.4rem 0; font-size: .92rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .85rem; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line);
+  vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td:first-child { white-space: nowrap; }
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">AI Radar</a><nav><a href="digests.html">Digests</a> <a href="ai-radar.atom">Feed</a> <a href="https://github.com/mnhatdaous/ai-radar">GitHub</a></nav></header>
+<div class="pager"><a href="2026-12-28.html">← 2026-12-28</a><a href="2026-12-30.html">2026-12-30 →</a></div><div class="tools"><input id="q" type="search" placeholder="Filter this page…" aria-label="Filter this page" autocomplete="off"></div><nav class="jump"><a href="#top-stories">Top stories</a><a href="#news-50">News (50)</a><a href="#labs-companies-and-newsletters-22">Labs, companies and newsletters (22)</a><a href="#research-papers-161">Research papers (161)</a><a href="#tools-and-launches-3">Tools and launches (3)</a><a href="#open-source-repos-11">Open-source repos (11)</a><a href="#models-and-datasets-4">Models and datasets (4)</a><a href="#releases-6">Releases (6)</a><a href="#discussions-13">Discussions (13)</a></nav><main id="digest"><h1>AI Radar · 2026-12-29</h1>
+<blockquote>
+<p><strong>275 new items</strong> grouped into <strong>270 stories</strong> · paper 161 · news 55 · blog 22 · discussion 13 · repo 11 · release 6 · tool 3 · dataset 3 · model 1 · 74 of 76 sources ok</p>
+</blockquote>
+<h2 id="top-stories">Top stories</h2>
+<ol>
+<li><strong><a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a></strong> — GitHub Trending · new · <code>agents</code> <code>open-source</code>
+<ul>
+<li>Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</li>
+<li>★ 4.3k (+841 today)</li>
+</ul>
+</li>
+<li><strong><a href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers' work and banning their accounts?</a></strong> — Hacker News · 18h ago · <code>research</code>
+<ul>
+<li>HN 1965 pts · 567 comments · discussion: <a href="https://news.ycombinator.com/item?id=51086611">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://emeraldbook.org/news/dec-2526-2/">Every &quot;rogue AI&quot; incident was prompted to go rogue</a></strong> — Hacker News · 3h ago
+<ul>
+<li>HN 248 pts · 132 comments · discussion: <a href="https://news.ycombinator.com/item?id=51098769">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Companion-Inc/feynman">Companion-Inc/feynman</a></strong> — GitHub Trending · new · <code>agents</code> <code>open-source</code>
+<ul>
+<li>The open source AI research agent.</li>
+<li>★ 10.9k (+228 today)</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.34357">Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule</a></strong> — HF Daily Papers · 1d ago · <code>llm</code>
+<ul>
+<li>Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal…</li>
+<li>▲ 56 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/every-app/openhawk">every-app/openhawk</a></strong> — GitHub · 13h ago · <code>open-source</code>
+<ul>
+<li>The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.</li>
+<li>★ 305</li>
+</ul>
+</li>
+<li><strong><a href="https://latent.space/p/ainews-declaude/">[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</a></strong> — Latent Space · 56m ago · <code>llm</code>
+<ul>
+<li>December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.</li>
+</ul>
+</li>
+<li><strong><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/">6 ways to stick to your 2027 resolutions with Search</a></strong> — Google AI · 15h ago
+<ul>
+<li>Animation with varying color backgrounds and &quot;2027&quot;. Instead of the 0 there are different products, one at a time, and a Google search bar over each product</li>
+</ul>
+</li>
+<li><strong><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></strong> — AWS Machine Learning · 14h ago · <code>agents</code> <code>coding</code> <code>infra</code>
+<ul>
+<li>Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state…</li>
+<li>covered by <a href="https://www.unite.ai/aws-previews-codex-powered-managed-agents-on-amazon-bedrock/" title="AWS Previews Codex-Powered Managed Agents on Amazon Bedrock">Unite.AI</a></li>
+</ul>
+</li>
+<li><strong><a href="https://latent.space/p/ai-media-2026/">AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</a></strong> — Latent Space · 16h ago
+<ul>
+<li>In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">AI’s gift to workers in 2027 could be more security holes to patch</a></strong> — TechCrunch · 8h ago
+<ul>
+<li>AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.</li>
+</ul>
+</li>
+<li><strong><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">Can a word-guessing game keep AI under control?</a></strong> — TechCrunch · 9h ago · <code>safety</code>
+<ul>
+<li>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.</li>
+</ul>
+</li>
+</ol>
+<h2 id="news-50">News (50)</h2>
+<ul>
+<li><strong><a href="https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/">When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</a></strong> — TechCrunch · 10h ago · <code>business</code>
+<ul>
+<li>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.</li>
+</ul>
+</li>
+<li><strong><a href="https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/">Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</a></strong> — MarkTechPost · 3h ago · <code>agents</code> <code>llm</code>
+<ul>
+<li>Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no…</li>
+<li>covered by <a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/" title="Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption">The Decoder</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast">Black Box: The Chatbots | 14 days | Ep 2 – podcast</a></strong> — The Guardian · 4h ago · <code>llm</code>
+<ul>
+<li>Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It…</li>
+<li>covered by <a href="https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1" title="Black Box: The Chatbots | Spirals | Episode 1">The Guardian</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">Trump refuses to sign tougher AI export control bill — but will let it become law</a></strong> — The Verge · 16h ago · <code>policy</code>
+<ul>
+<li>President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…</li>
+</ul>
+</li>
+<li><strong><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">2026 was the year that AI changed security forever</a></strong> — Ars Technica · 18h ago
+<ul>
+<li>The good, the bad, and the hype of AI's role in today's security regimens.</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents">I’m ready to hand my inbox over to AI</a></strong> — The Verge · 18h ago
+<ul>
+<li>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/tech/1062023/pangram-ai-writing-2026">The year AI broke our faith in the written world</a></strong> — The Verge · 18h ago · <code>llm</code>
+<ul>
+<li>AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win">The AI race to where?</a></strong> — The Verge · 19h ago · <code>safety</code>
+<ul>
+<li>Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html">A.I. Images Have Destroyed the Social Institution of Photography</a></strong> — New York Times · 11h ago
+<ul>
+<li>Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.</li>
+</ul>
+</li>
+<li><strong><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">Vague prompts are holding your AI coding agent back, new benchmark shows</a></strong> — The Decoder · 12h ago · <code>coding</code> <code>evals</code> <code>agents</code> <code>llm</code>
+<ul>
+<li>The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html">The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing</a></strong> — New York Times · 14h ago
+<ul>
+<li>The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”</li>
+</ul>
+</li>
+<li><strong><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">Anthropic faces criticism over hidden data collection in Claude apps</a></strong> — The Decoder · 15h ago · <code>llm</code>
+<ul>
+<li>Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called &quot;Umber Finch&quot; ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's…</li>
+</ul>
+</li>
+<li><strong><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">Users could be liable for what AI agents do, even when they have little control over them</a></strong> — The Decoder · 16h ago · <code>agents</code> <code>research</code>
+<ul>
+<li>AI providers can act as &quot;shadow principals,&quot; steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china">Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling</a></strong> — The Guardian · 16h ago · <code>infra</code>
+<ul>
+<li>Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping…</li>
+</ul>
+</li>
+<li><strong><a href="https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026">Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney</a></strong> — The Guardian · 17h ago
+<ul>
+<li>The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three…</li>
+</ul>
+</li>
+<li><em>…and 33 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="labs-companies-and-newsletters-22">Labs, companies and newsletters (22)</h2>
+<ul>
+<li><strong><a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/">How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</a></strong> — AWS Machine Learning · 13h ago · <code>agents</code>
+<ul>
+<li>How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed…</li>
+</ul>
+</li>
+<li><strong><a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/">Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</a></strong> — AWS Machine Learning · 14h ago · <code>business</code>
+<ul>
+<li>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/lu_gao/5-best-ai-visibility-geo-audit-tools-in-2026-including-affordable-alternatives-to-99-499mo-4cef">5 Best AI Visibility &amp; GEO Audit Tools in 2026 (Including Affordable Alternatives to $99-$499/mo Suites)</a></strong> — DEV Community · 1m ago · <code>llm</code>
+<ul>
+<li>As more buyers ask ChatGPT, Perplexity, Google Gemini, and Claude for software recommendations, Generative Engine Optimization (GEO) tools have exploded in 2026. The catch? Most of the well-known AI visibility trackers…</li>
+<li>covered by <a href="https://www.unite.ai/best-ai-document-analysis-tools/" title="10 Best AI Document Analysis Tools (2026)">Unite.AI</a></li>
+</ul>
+</li>
+<li><strong><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/">Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</a></strong> — GitHub Blog · 15h ago
+<ul>
+<li>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…</li>
+</ul>
+</li>
+<li><strong><a href="https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html">Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</a></strong> — Sebastian Raschka · 16h ago · <code>llm</code> <code>open-source</code>
+<ul>
+<li>Of the 110 open-weight LLMs I looked at in 2026, 88% of those below 100B parameters use GQA, and 68% of those at 500B or above use MLA.</li>
+</ul>
+</li>
+<li><strong><a href="https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/">Astryx: Building a Design System With the Community</a></strong> — Engineering at Meta · 14h ago · <code>agents</code> <code>open-source</code>
+<ul>
+<li>In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces…</li>
+</ul>
+</li>
+<li><strong><a href="https://tldr.tech/ai/2026-12-28">Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</a></strong> — TLDR AI · 1d ago · <code>llm</code></li>
+<li><strong><a href="https://dev.to/divya_sharma_28/benefits-of-5g-technology-in-india-2m4">Benefits of 5G Technology in India</a></strong> — DEV Community · 1m ago
+<ul>
+<li>Benefits of 5G Technology in India Technology is developing rapidly, and the internet has become an important part of our daily lives. From online education and digital payments to entertainment and business, people…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/edvanceinnovators/what-do-you-think-about-ai-and-philosophy-does-it-make-sense-4acn">What do you think about AI and Philosophy does it make sense?</a></strong> — DEV Community · 2m ago</li>
+<li><strong><a href="https://dev.to/lu_gao/how-to-rank-in-perplexity-ai-chatgpt-search-in-2026-complete-geo-checklist-free-llmstxt-ndj">How to Rank in Perplexity AI &amp; ChatGPT Search in 2026 (Complete GEO Checklist + Free llms.txt Template)</a></strong> — DEV Community · 3m ago · <code>llm</code>
+<ul>
+<li>If you run a SaaS, indie tool, or content site in 2026, you have probably noticed a major shift: buyers are no longer just typing keywords into Google—they are asking Perplexity AI, ChatGPT Search, Google Gemini, and…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/postdovo/scheduling-social-posts-from-cursor-or-claude-an-mcp-workflow-for-people-leaving-buffer-1cl">Scheduling Social Posts From Cursor or Claude: An MCP Workflow for People Leaving Buffer</a></strong> — DEV Community · 3m ago · <code>agents</code> <code>coding</code> <code>llm</code>
+<ul>
+<li>Scheduling Social Posts From Cursor or Claude: An MCP Workflow for People Leaving Buffer I work in marketing at PostDovo, so read this with that in mind. Still, this workflow is less about any one product and more about…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/yashu26/ecommerce-seo-services-in-india-how-to-increase-online-store-traffic-and-sales-3cdd">Ecommerce SEO Services in India: How to Increase Online Store Traffic and Sales</a></strong> — DEV Community · 4m ago
+<ul>
+<li>` Running an online store is not just about listing products and waiting for customers. With thousands of businesses competing for attention on Google, your products need to appear when potential buyers search for them…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/ooyu_a97cfac41c3/terminal-agents-vs-ide-autocomplete-why-my-editor-is-mostly-a-diff-viewer-now-3pan">Terminal Agents vs. IDE Autocomplete: Why My Editor Is Mostly a Diff Viewer Now</a></strong> — DEV Community · 4m ago · <code>coding</code> <code>agents</code> <code>llm</code>
+<ul>
+<li>Two years ago, AI coding meant waiting for gray ghost text inside your editor and hitting Tab 400 times a day. In late 2026, a huge chunk of solo builders barely touch inline autocomplete anymore. Instead, the workflow…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/buluo/choosing-low-medium-and-high-ai-reasoning-effort-by-task-to-cut-token-spend-4ii7">Choosing Low, Medium, and High AI Reasoning Effort by Task to Cut Token Spend</a></strong> — DEV Community · 5m ago · <code>llm</code> <code>agents</code> <code>coding</code>
+<ul>
+<li>Disclosure: This technical write-up was prepared with AI assistance and checked against public measurement datasets from Artificial Analysis, BoostRail, DataLLM Lab, Vals AI, and AIHubMix. When developers plug reasoning…</li>
+</ul>
+</li>
+<li><strong><a href="https://dev.to/lumiogames/six-months-solo-recap-creation-isnt-the-moat-anymore-how-game-devs-should-navigate-2027-4omm">Six Months Solo Recap: Creation Isn't the Moat Anymore — How Game Devs Should Navigate 2027</a></strong> — DEV Community · 5m ago
+<ul>
+<li>When I moved to Foshan on July 1, I gave myself a six-month countdown in my first solo-founder log: if I had nothing real to show by December, I would go right back to sending out resumes. Six months are up today. For…</li>
+</ul>
+</li>
+<li><em>…and 3 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="research-papers-161">Research papers (161)</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.39241">Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>agents</code> <code>evals</code> <code>safety</code>
+<ul>
+<li>A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.</li>
+<li>▲ 16 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40783">Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback</a></strong> — HF Daily Papers · 1d ago · <code>agents</code> <code>robotics</code>
+<ul>
+<li>Obs2Act co-evolves text-based strategic memory with self-checking executable perception tools via a shared Blackboard, improving long-horizon embodied manipulation success and efficiency without parameter updates.</li>
+<li>▲ 11 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40074">Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait</a></strong> — HF Daily Papers · 1d ago · <code>llm</code>
+<ul>
+<li>Language models can encode the meaning of traits like animal weight in internal representations that influence seemingly unrelated numerical outputs, with the effect shaped by existing knowledge and architecture.</li>
+<li>▲ 10 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.32646">Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences</a></strong> — HF Daily Papers · 1d ago · <code>evals</code> <code>llm</code> <code>multimodal</code>
+<ul>
+<li>EgoSandbox and EgoDays provide a scalable benchmark for testing whether memory methods in multimodal egocentric assistants can distinguish similar daily routines and recall the correct experiences, revealing that…</li>
+<li>▲ 8 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.35525">TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</a></strong> — HF Daily Papers · 1d ago · <code>infra</code> <code>multimodal</code> <code>llm</code>
+<ul>
+<li>TRACER, a post-quantization K/V calibration method guided by causal attention sensitivity, reduces temporal error in quantized causal world models, improving visual quality while lowering latency and memory.</li>
+<li>▲ 4 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40707">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></strong> — HF Daily Papers · 1d ago · <code>agents</code> <code>coding</code> <code>evals</code>
+<ul>
+<li>BenchSage is an autonomous pipeline that converts plain-language requests into verified agent benchmarks by distilling existing benchmarks into reusable skills and using independent agents to plan, review, construct…</li>
+<li>▲ 3 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.41448">Motion World Models for Robot Control</a></strong> — HF Daily Papers · 1d ago · <code>multimodal</code> <code>research</code> <code>robotics</code>
+<ul>
+<li>We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a…</li>
+<li>▲ 3 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40750">UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>multimodal</code> <code>safety</code>
+<ul>
+<li>Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling…</li>
+<li>▲ 3 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40471">HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction</a></strong> — HF Daily Papers · 1d ago · <code>multimodal</code>
+<ul>
+<li>Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile…</li>
+<li>▲ 2 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40423">Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts</a></strong> — HF Daily Papers · 1d ago · <code>agents</code> <code>coding</code> <code>evals</code>
+<ul>
+<li>Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop…</li>
+<li>▲ 2 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.38166">AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills</a></strong> — HF Daily Papers · 1d ago · <code>evals</code> <code>multimodal</code>
+<ul>
+<li>AF-JEV, trained with Prosody-Contrast Replay, selects emphasis-dependent replay data to prevent skill loss and improves stress-pair accuracy while matching or exceeding comparable audio JEV benchmarks.</li>
+<li>▲ 1 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.27322">MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages</a></strong> — HF Daily Papers · 1d ago · <code>llm</code> <code>open-source</code> <code>research</code>
+<ul>
+<li>Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely…</li>
+<li>▲ 1 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40160">Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS</a></strong> — HF Daily Papers · 1d ago
+<ul>
+<li>Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous…</li>
+<li>▲ 1 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.40950">SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos</a></strong> — HF Daily Papers · 1d ago
+<ul>
+<li>SIFT-4D uses reinforcement learning and validation-based rewards to selectively transfer noisy real-world video pseudo-labels, improving 4D tracking and reconstruction.</li>
+</ul>
+</li>
+<li><strong><a href="https://arxiv.org/abs/2612.44674">AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek</a></strong> — arXiv · 19h ago · <code>multimodal</code> <code>business</code> <code>evals</code> <code>research</code>
+<ul>
+<li>Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek…</li>
+</ul>
+</li>
+<li><em>…and 145 more stories in the day's archive file.</em></li>
+</ul>
+<h2 id="tools-and-launches-3">Tools and launches (3)</h2>
+<ul>
+<li><strong><a href="https://github.com/anycua/kalino">Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive</a></strong> — Show HN · 10h ago · <code>open-source</code>
+<ul>
+<li>Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source…</li>
+<li>HN 17 pts · 2 comments · discussion: <a href="https://news.ycombinator.com/item?id=51093831">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://omalled.com/projects/apps/uncraq/">Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</a></strong> — Show HN · 6h ago
+<ul>
+<li>I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring…</li>
+<li>HN 9 pts · 2 comments · discussion: <a href="https://news.ycombinator.com/item?id=51096951">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio">rafaelcaricio/portrait-acting-studio</a></strong> — HF Spaces · 6d ago · <code>open-source</code>
+<ul>
+<li>Trending Space on Hugging Face · 77 likes.</li>
+<li>♥ 77 on HF</li>
+</ul>
+</li>
+</ul>
+<h2 id="open-source-repos-11">Open-source repos (11)</h2>
+<ul>
+<li><strong><a href="https://github.com/farrashaykar/not-just-x">farrashaykar/not-just-x</a></strong> — GitHub · 1d ago · <code>agents</code> <code>llm</code> <code>multimodal</code>
+<ul>
+<li>Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.</li>
+<li>★ 640</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Hacker-Valley-Media/Interceptor">Hacker-Valley-Media/Interceptor</a></strong> — GitHub Trending · new · <code>agents</code>
+<ul>
+<li>Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.</li>
+<li>★ 884 (+45 today)</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/rahilp/second-brain-cloudflare">rahilp/second-brain-cloudflare</a></strong> — GitHub Trending · new · <code>llm</code> <code>agents</code> <code>coding</code>
+<ul>
+<li>One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.</li>
+<li>★ 1.1k (+43 today)</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/alesha-pro/Tundra">alesha-pro/Tundra</a></strong> — GitHub · 2d ago · <code>infra</code> <code>llm</code>
+<ul>
+<li>Ampere-first LLM inference engine.</li>
+<li>★ 331</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/ramonw18/llama-stack">ramonw18/llama-stack</a></strong> — GitHub · 6d ago · <code>agents</code> <code>evals</code> <code>infra</code> <code>llm</code>
+<ul>
+<li>Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.</li>
+<li>★ 491</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Forgta/guidance-ai">Forgta/guidance-ai</a></strong> — GitHub · 6d ago · <code>agents</code> <code>coding</code> <code>llm</code>
+<ul>
+<li>For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.</li>
+<li>★ 490</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/EynaExp/reva">EynaExp/reva</a></strong> — GitHub · 4d ago · <code>agents</code>
+<ul>
+<li>REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.</li>
+<li>★ 231</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/boraiks/illustrate">boraiks/illustrate</a></strong> — GitHub · 6d ago · <code>agents</code> <code>llm</code>
+<ul>
+<li>Name a thing, get an interactive cutaway of how it works. An agent skill.</li>
+<li>★ 239</li>
+</ul>
+</li>
+</ul>
+<h2 id="models-and-datasets-4">Models and datasets (4)</h2>
+<ul>
+<li><strong><a href="https://huggingface.co/sand-ai/MAGI-2">sand-ai/MAGI-2</a></strong> — HF Models · 8d ago · <code>multimodal</code> <code>open-source</code>
+<ul>
+<li>Trending text-to-video on Hugging Face · 358 likes.</li>
+<li>♥ 358 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/datasets/mattbeton/vinyl-reconstruction">mattbeton/vinyl-reconstruction</a></strong> — HF Datasets · 6d ago · <code>multimodal</code> <code>open-source</code>
+<ul>
+<li>Playing a record from photographs of its grooves This experiment recovers mono audio from a 12-inch record filmed at 33⅓ rpm using an iPhone 17 Pro Max. The… Trending dataset on Hugging Face · 103 likes · 367 downloads.</li>
+<li>♥ 103 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/datasets/saltlux/EthicsAI-K-Culture-VQA">saltlux/EthicsAI-K-Culture-VQA</a></strong> — HF Datasets · 26d ago · <code>open-source</code>
+<ul>
+<li>한국 문화 맥락 이해 멀티모달 벤치마크 (K-Culture-VQA) 데이터셋 요약 (Dataset Summary) K-Culture-VQA는 이미지와 대화에 담긴 한국의 사회·문화적 맥락을 이해하는 능력을 평가하기 위한 멀티모달 데이터셋입니다. 서강대학교 NLP &amp; ISDS Lab이… Trending dataset on Hugging Face · 52 likes · 1,030…</li>
+<li>♥ 52 on HF</li>
+</ul>
+</li>
+<li><strong><a href="https://huggingface.co/datasets/Zyphra/ZONOS3-dataset">Zyphra/ZONOS3-dataset</a></strong> — HF Datasets · 16d ago · <code>open-source</code>
+<ul>
+<li>ZONOS3 dataset The ZONOS3 training data whose publishers release it under an open licence, with our ASR labels, split into one repository per licence family… Trending dataset on Hugging Face · 166 likes · 1,346…</li>
+<li>♥ 166 on HF</li>
+</ul>
+</li>
+</ul>
+<h2 id="releases-6">Releases (6)</h2>
+<ul>
+<li><strong><a href="https://github.com/huggingface/trl/releases/tag/v1.21.0">trl v1.21.0</a></strong> — GitHub Releases · 17m ago · <code>agents</code> <code>open-source</code>
+<ul>
+<li>Features 🌳 Tree attention at half the time and memory AsyncGRPO packs the samples that share a prefix into one tree. Attention now reads each sample's path through the tree once, instead of once per segment. The more…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/huggingface/diffusers/releases/tag/v0.44.0">Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism</a></strong> — GitHub Releases · 1h ago · <code>infra</code> <code>open-source</code>
+<ul>
+<li>Tip You can now edit images with Ideogram 4.6 dev, serve a pipeline over HTTP from the command line, and split both model weights and long sequences across GPUs. This release also adds two ways to run compressed models…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1">langgraph-checkpoint-postgres==3.3.1</a></strong> — GitHub Releases · 2h ago
+<ul>
+<li>Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 )…</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow-harness%401.0.228">@ai-sdk/workflow-harness@1.0.228</a></strong> — GitHub Releases · 5h ago
+<ul>
+<li>Patch Changes Updated dependencies [7309a12] Updated dependencies [ 8dad01b ] @ai-sdk/harness@2.0.16</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk%2Fworkflow%402.0.144">@ai-sdk/workflow@2.0.144</a></strong> — GitHub Releases · 5h ago
+<ul>
+<li>Patch Changes Updated dependencies [ fec9dbf ] ai@7.1.22</li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0">pydantic-ai v2.85.0 (2026-12-28)</a></strong> — GitHub Releases · 14h ago · <code>multimodal</code>
+<ul>
+<li>What's Changed 🚀 Features [voice-authority] Add a private excerpt hook to render_relabeled_history_as_data for term-aware cuts by @DouweM in #19388 Add DurableTraits.deferred_replay_patches , asked as the run starts for…</li>
+</ul>
+</li>
+</ul>
+<h2 id="discussions-13">Discussions (13)</h2>
+<ul>
+<li><strong><a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer">The Mind of a DeepSeek Engineer</a></strong> — Hacker News · 11h ago · <code>llm</code>
+<ul>
+<li>HN 492 pts · 248 comments · discussion: <a href="https://news.ycombinator.com/item?id=51093131">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://edison-land.github.io/fraude/?lang=en">Fraude – Anthropic Wall of Shame</a></strong> — Hacker News · 10h ago
+<ul>
+<li>HN 481 pts · 93 comments · discussion: <a href="https://news.ycombinator.com/item?id=51093899">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://somebodygpt.com/">SomebodyGPT – Humans Replace AI</a></strong> — Hacker News · 18h ago
+<ul>
+<li>HN 388 pts · 176 comments · discussion: <a href="https://news.ycombinator.com/item?id=51086663">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/">AI Is Making Everything Sound the Same</a></strong> — Hacker News · 1h ago
+<ul>
+<li>HN 69 pts · 32 comments · discussion: <a href="https://news.ycombinator.com/item?id=51099528">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">Mistral AI discloses breach, asks users to rotate credentials</a></strong> — Hacker News · 13h ago · <code>llm</code>
+<ul>
+<li>HN 159 pts · 26 comments · discussion: <a href="https://news.ycombinator.com/item?id=51091536">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/">American companies must protect 'open-weight' AI from regulatory capture</a></strong> — Hacker News · 7h ago · <code>open-source</code> <code>policy</code>
+<ul>
+<li>HN 68 pts · 2 comments · discussion: <a href="https://news.ycombinator.com/item?id=51096430">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://news.ycombinator.com/item?id=51089986">Doomerism is more exhausting than AI</a></strong> — Hacker News · 14h ago · <code>coding</code> <code>open-source</code>
+<ul>
+<li>Over the last week the HN frontpage has been absolutely full to the brim with negativity. People mourning the perceived loss of their careers, people giving up on the things that have brought them happiness and…</li>
+<li>HN 64 pts · 43 comments</li>
+</ul>
+</li>
+<li><strong><a href="https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/">AI is becoming a second brain at the expense of your first one</a></strong> — Hacker News · 10h ago
+<ul>
+<li>HN 35 pts · 12 comments · discussion: <a href="https://news.ycombinator.com/item?id=51094216">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/">AI will go down as the worst invention by humankind</a></strong> — Hacker News · 17h ago
+<ul>
+<li>HN 53 pts · 54 comments · discussion: <a href="https://news.ycombinator.com/item?id=51087197">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://github.com/Aligned-Institute/owasp-llm-procurement-checklist">OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</a></strong> — Hacker News · 11h ago · <code>llm</code>
+<ul>
+<li>HN 35 pts · 1 comments · discussion: <a href="https://news.ycombinator.com/item?id=51093486">HN</a></li>
+</ul>
+</li>
+<li><strong><a href="https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/">Time for Anthropic to Build the Tower</a></strong> — Hacker News · 1d ago
+<ul>
+<li>HN 60 pts · 66 comments · discussion: <a href="https://news.ycombinator.com/item?id=51081568">HN</a></li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3>Source health</h3>
+<ul>
+<li><code>nature-ml</code> failed: HTTP 503 from www.nature.com</li>
+<li><code>xai-news</code> failed: no sitemap URL matches `include`; did the site change?</li>
+</ul>
+<p><em>Generated 2026-12-29 07:23 UTC by ai-radar.</em></p>
+</main><div class="pager"><a href="2026-12-28.html">← 2026-12-28</a><a href="2026-12-30.html">2026-12-30 →</a></div>
+<footer>Built from the daily digests. Headlines and short excerpts come from the sources' own feeds, and every item links back to its source. Source: <a href="https://github.com/mnhatdaous/ai-radar">mnhatdaous/ai-radar</a>.</footer>
+</div>
+<script>
+(function () {
+  var box = document.getElementById("q");
+  var main = document.getElementById("digest");
+  if (!box || !main) return;
+  box.addEventListener("input", function () {
+    var needle = box.value.trim().toLowerCase();
+    var groups = [], current = null;
+    Array.prototype.forEach.call(main.children, function (el) {
+      if (el.tagName === "H2" || el.tagName === "H3") {
+        current = { heading: el, entries: [] };
+        groups.push(current);
+      } else if (current && (el.tagName === "UL" || el.tagName === "OL")) {
+        Array.prototype.forEach.call(el.children, function (li) { current.entries.push(li); });
+      }
+    });
+    groups.forEach(function (group) {
+      var shown = 0;
+      group.entries.forEach(function (li) {
+        var match = !needle || li.textContent.toLowerCase().indexOf(needle) > -1;
+        li.classList.toggle("hidden", !match);
+        if (match) shown++;
+      });
+      group.heading.classList.toggle("hidden", !!needle && group.entries.length > 0 && shown === 0);
+    });
+  });
+})();
+</script>
+</body>
+</html>
